@@ -1,0 +1,2640 @@
+{
+  "escenas": {
+    "d1_prologo": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Son las 9:03 de la mañana en la colonia Nápoles. El saco de Carmelo costó lo que costó. El sueldo no lo alcanza, pero la planchada sí."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Güey, ¿otra vez zapatos nuevos? Ya van tres pares y sigues pidiéndome prestado para el Metro."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Se llama inversión, Beto. Un hombre elegante abre puertas."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Una puerta abierta es lo que te va a quedar cuando te corran. A ver, ¿cuánto traes en efectivo?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Seiscientos pesos. Para imprevistos."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "¿Y en el banco?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Dos mil cuatrocientos. Para lo demás."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Mira, Melo: el efectivo se pierde de un golpe, en el Metro, en un taxi, en un descuido. El banco se va de a poquito, con comisiones. Deposita, güey."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Yo prefiero lo que se ve."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Ese fue tu primer error. El segundo fue pedirme prestado para unos zapatos."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "¡Los números, señores! ¡La meta no se alcanza sola! Y Carmelo, ese pañuelo no es parte del uniforme."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Con todo respeto, licenciado Barrera, es parte de mi carácter."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "El carácter no genera llamadas resueltas. Póngase la diadema."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d1_valeria"
+    },
+    "d1_valeria": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "La primera llamada del día entra con la luz roja parpadeando. En la pantalla: cliente Valeria, Polanco, cuenta premium."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Buenos días, le atiende Carmelo. ¿En qué puedo servirle?"
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "¡Me cobraron dos veces! ¡Dos! ¿Sabes lo que cuesta una cena en Polanco?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entiendo, señora, déjeme revisar su cuenta."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Señorita. Y no necesito que revises, necesito que me regresen mi dinero. Hoy."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(susurrando desde el cubículo de al lado) Cuidado, güey, esa suena a que se desayuna a los gerentes."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "En el monitor, el cronómetro de la llamada ya va en cuatro minutos. Barrera pasa detrás de la fila, golpeteando su bolígrafo."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "¿Sigues ahí? ¿O también te fuiste de vacaciones con mi dinero?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Aquí sigo. Veo los dos cargos. Tengo tres caminos y usted me dirá cuál prefiere."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo respira hondo y se acomoda el pañuelo. Toca elegir cómo hablarle."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Empatía: «Es una situación horrible. Voy a resolverle esto ahorita mismo.»",
+          "siguiente": "d1_v_a",
+          "efectos": {
+            "dinero": 0,
+            "energia": -5,
+            "dia": 0,
+            "afinidad": {
+              "valeria": 4
+            }
+          }
+        },
+        {
+          "texto": "Protocolo: «El reembolso tarda de 5 a 7 días hábiles.»",
+          "siguiente": "d1_v_b",
+          "efectos": {
+            "dinero": 0,
+            "energia": -2,
+            "dia": 0,
+            "afinidad": {
+              "valeria": 0
+            }
+          }
+        },
+        {
+          "texto": "Coqueteo: «Con esa voz tan firme, usted debería dirigir esta empresa.»",
+          "siguiente": "d1_v_c",
+          "efectos": {
+            "dinero": 0,
+            "energia": -3,
+            "dia": 0,
+            "afinidad": {
+              "valeria": -3
+            }
+          }
+        }
+      ]
+    },
+    "d1_v_a": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Con todo respeto, es una situación horrible. Voy a resolverle esto ahorita mismo y se lo regreso hoy."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "…Gracias. Qué bueno que alguien por fin habló como persona."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Dígame, señorita, ¿la cena estuvo al menos buena? Para que el cargo doble valga la pena."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "(riéndose a pesar de sí misma) Un risotto frío y un mesero que nos cantó el cumpleaños sin que nadie se lo pidiera."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces el cargo doble es por el show. Ya lo reverso."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(moviendo los labios sin voz) ¿Qué estás haciendo? ¡Apégate al guion!"
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Oye, tu nombre era Carmelo, ¿verdad? Voy a pedir que me atiendas a ti si vuelvo a llamar."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Será un honor. Que tenga un excelente día."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Cuelga. Su cronómetro marca doce minutos, cuatro más de la meta. Pero en la pantalla de calidad aparece una estrella dorada."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Doce minutos, Carmelo. Pero la clienta pidió felicitarlo. Siga así, con menos adornos."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d1_cierre"
+    },
+    "d1_v_b": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "El tiempo de reembolso es de cinco a siete días hábiles, señorita."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "¿Eres un robot o te programaron así de mal?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Es el procedimiento establecido por la empresa."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Qué bonito procedimiento. Yo con esa lana pago la renta de un mes, y tú me contestas como contestadora."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(susurrando) Se te está yendo la llamada, Melo, se te va."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Lamento la inconveniencia. ¿Hay algo más en lo que pueda ayudarle?"
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Sí. En aprender a hablar con humanos. Pásame a tu supervisor."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "La llamada termina sin disculpa, sin reembolso adelantado y sin estrella. Solo queda el zumbido de la diadema."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Escalada a supervisión. Eso mancha el reporte, Carmelo. Le cuesta puntos al equipo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Seguí el protocolo al pie de la letra, licenciado."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "El protocolo es el piso, no el techo. Aprenda la diferencia."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d1_cierre"
+    },
+    "d1_v_c": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Con esa voz tan firme, creo que usted debería dirigir esta empresa."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "¿Perdón? ¿Me estás ligando por el servicio al cliente?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Solo reconozco el talento donde lo escucho, señorita."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Mira, galán de call center, mi tiempo cuesta más que tu saco. Y se nota que tu saco costó caro."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(tapándose la cara con las dos manos) No, no, no, no."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Prometo resolver su reembolso con la misma elegancia."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Resuélvelo con eficiencia, que es más barata. Y a la próxima, guárdate los piropos."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Cuelgan. Barrera pasa detrás de Carmelo. No dice nada. Su bolígrafo sí: tac, tac, tac, sobre la mesa de enfrente."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(en voz baja) Fue un cumplido genuino."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Fue un cumplido que te va a costar la quincena, genio."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Una nota amarilla aparece pegada en su monitor: «Hablamos el viernes. —B.»"
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d1_cierre"
+    },
+    "d1_cierre": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Seis de la tarde. El Metro Nápoles escupe gente como si el día se les hubiera atorado en la garganta."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(revisando su cartera) Seiscientos pesos, dos mil cuatrocientos en el banco, y un saco que vale más que mi esperanza."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Por lo menos hoy no te robaron. Todavía."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Gracias por tu optimismo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "No es optimismo, es estadística. Ándale, vámonos por unos tacos de canasta antes de que se acaben."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Un vendedor ambulante pasa gritando «¡Jícama, pepino, mango con chile!». Un microbús frena en seco y casi se lleva a una señora con su carrito del mandado."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Beto, ¿tú crees que alguien en esta ciudad llegue a algo sin tener que mentir un poquito?"
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Pues el que miente poquito llega poquito. Y el que miente mucho llega a la tele."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Hay días en que quisiera ser el de la tele."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Hay días en que tú ya eres un personaje de tele, hermano. Pero de comedia, porque la tragedia no te la cree nadie."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Los dos se pierden entre la gente, rumbo a la fonda de siempre. Mañana será otro día de deudas con buen peinado."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d2_beto"
+    },
+    "d2_beto": {
+      "ilustracion": "cantina",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "La cantina «El Farolito» huele a limón, humo viejo y promesas rotas. En la rockola suena un bolero que nadie pidió."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Va la primera, por el pasado. Y la segunda, por tus deudas."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Yo no tengo deudas, tengo compromisos de largo plazo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Los compromisos de largo plazo se llaman «rentas», güey. Y la tuya vence el cinco."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Lo sé. Por eso mañana pienso ser un ejemplo de productividad."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Mira, te voy a dar un consejo de amigo: en el call center hay horas muertas. Y en esas horas muertas, se sobrevive con la Culebrita."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿La culebrita de pixeles verdes? Beto, soy un hombre de refinamiento."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Un hombre de refinamiento que lleva once días sin sonreír de verdad. Juega una ronda, relájate. Eso sí: si ves que se acerca Barrera, cambia la pantalla."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿Cómo sabré que se acerca?"
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Perfume dulce, el bolígrafo golpeteando, y esa voz de «a ver, a ver, a ver». Yo te aviso gritando «¡semáforo!»."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Eres un buen amigo, Beto, aunque me cobres los consejos con cerveza."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Y tú un buen tonto, aunque te pongas pañuelo. Salud."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d2_trabajo"
+    },
+    "d2_trabajo": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Martes, 2:40 de la tarde. La cola de llamadas se vació de repente, como si la ciudad entera se hubiera ido a comer."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(mirando el reloj) Quedan tres horas de turno y cero llamadas."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(desde el cubículo de al lado, sin voltear) Ya sabes lo que hay en la carpeta de «Reportes»."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Sí, sí. Culebrita.exe. Pero hoy debería adelantar mis reportes de calidad."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Los reportes de calidad nadie los lee, Melo. Los lee Barrera, y los lee con rencor."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "La pantalla de Carmelo muestra dos carpetas: una con el reporte semanal a medias, otra con un ícono verde de una culebra sonriente."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Si hago los reportes, gano reputación. Si juego, gano ánimo. Pero me arriesgo a que Barrera me ponga tiempo extra."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "El ánimo también paga cuentas, güey. Nomás no te pases."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Del otro lado del piso, Cami, de la colonia Narvarte, levanta la mirada y le hace un gesto tipo «yo te vi pensándolo»."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "(articulando sin voz) Elige, dandy. Que se te va el turno."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Hasta mi consciencia es chismosa en este lugar."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Adelantar los reportes de calidad.",
+          "siguiente": "d2_bien",
+          "efectos": {
+            "dinero": 0,
+            "energia": -4,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Abrir la Culebrita un ratito.",
+          "siguiente": "d2_serpiente",
+          "efectos": {
+            "dinero": 0,
+            "energia": 2,
+            "dia": 0,
+            "afinidad": {}
+          }
+        }
+      ]
+    },
+    "d2_bien": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo respira hondo, abre el reporte semanal y empieza a teclear con la solemnidad de un notario."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(murmurando) «Clientes atendidos, tiempo promedio, resolución al primer contacto…» Qué poesía tan triste."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "No me digas que de verdad estás trabajando. Me vas a hacer sentir mal."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Alguien tiene que mantener la dignidad de este piso."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "(acercándose con su café) Mira nomás, el dandy convertido en oficinista. ¿Te lastimaron en el camino?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Solo organizo mi tiempo, Cami. Es una virtud poco apreciada."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Ajá. Pues yo prefiero apreciar a la gente que se aburre conmigo. Pero bueno, buen reporte. Te quedó clarito."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "A las 5:10, Barrera pasa revisando monitores. Se detiene frente al de Carmelo, lee un renglón en silencio, y asiente una sola vez."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Bien, Carmelo. Esto sí lo puedo mostrar arriba."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Gracias, licenciado."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "No me dé las gracias. Dame más reportes así, y menos pañuelos."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "La reputación sube un poco. El cansancio también. Un día sobrio, de los que no salen en las películas."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d3_lila"
+    },
+    "d2_serpiente": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo abre «culebrita.exe» con el cuidado de quien desactiva una bomba. En la pantalla, una serpiente verde de pixeles empieza a serpentear."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(en voz baja) Come, pequeña. Crece. Sé más grande que mis problemas."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(sin voltear) Ya mero llegas a la manzana de abajo. Gira a la derecha, no a la izquierda."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "No me estreses, Beto. La serpiente ya mide treinta y dos cuadros."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Un olor dulce, como a perfume de abuela con ambición, empieza a flotar por el pasillo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(entre dientes) Semáforo… semáforo… ¡semáforo, güey!"
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "A lo lejos, la voz inconfundible: «A ver, a ver, a ver…». El bolígrafo golpea el escritorio de Cami. Tac. Tac. Tac."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(sudando) Estoy a tres cuadros de mi récord personal."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "¡Tu récord personal no vale tu quincena!"
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Los pasos de Barrera se acercan. Hay que decidir entre esconder la pantalla o aguantar una vuelta más."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Alt-Tab rápido y fingir que revisa un reporte.",
+          "siguiente": "d2_escapa",
+          "efectos": {
+            "dinero": 0,
+            "energia": 2,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Terminar la vuelta. Solo es un segundo.",
+          "siguiente": "d2_caught",
+          "efectos": {
+            "dinero": 0,
+            "energia": 2,
+            "dia": 0,
+            "afinidad": {}
+          }
+        }
+      ]
+    },
+    "d2_escapa": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Alt-Tab. Un reporte semanal en pantalla completa aparece como por arte de magia, justo cuando la sombra de Barrera cae sobre el cubículo."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "¿Trabajando, Carmelo?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Revisando métricas de resolución al primer contacto, licenciado. Con todo respeto, hay mucha tela de dónde cortar."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "(entrecerrando los ojos) Qué curioso. Su monitor está tibio."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Es que trabajo con pasión, licenciado."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Ajá. Siga con esa pasión. Y baje el volumen de lo que sea que haya estado escuchando."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Barrera se va. Beto se hunde en su silla como si hubiera corrido un maratón. Cami levanta el pulgar desde su cubículo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(susurrando) Eres un genio. Un genio imprudente, pero genio."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "No puedo creer que el reporte en pantalla fuera el correcto."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "(pasando con sus papeles) Buen reflejo, dandy. Qué bueno que el pañuelo no te estorbó."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo vuelve a abrir la Culebrita cuando el aroma se disipa. La serpiente, resignada, le espera exactamente donde la dejó."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d3_lila"
+    },
+    "d2_caught": {
+      "ilustracion": "oficina",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "La serpiente se come la manzana. Un sonidito triunfal, ¡bip!, retumba por todo el piso. Carmelo siente que el mundo se detiene."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "(a su espalda, con una calma que da miedo) Carmelo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Licenciado, puedo explicarlo."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Los jugadores de Culebrita tienen una postura inconfundible. Cuello rígido, ojos vidriosos, dedos nerviosos. A mi oficina."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "La oficina de Barrera huele a café requemado. Sobre el escritorio hay una taza que dice «El mejor jefe del mundo», regalo de alguien que seguramente quería un ascenso."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Tiempo extra forzoso. Dos horas hoy, dos mañana. Y sin goce de nada."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Licenciado, tengo un compromiso esta tarde."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Usted tiene una deuda con esta empresa. Los compromisos de tarde se cancelan."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(bajando la cabeza) Entendido. Con todo respeto."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "Ah, y Carmelo… (carraspea) para que lo sepa. Se gira a la derecha antes del último cuadro, no después."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo sale de la oficina sin saber si lo acaban de regañar o de aconsejar. En un cubículo, Beto se muerde los nudillos para no reírse."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d3_lila"
+    },
+    "d3_lila": {
+      "ilustracion": "mercado",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Sábado en Coyoacán. El mercado de artesanías huele a canela, copal y maíz recién asado. Hay un mariachi tocando cerca y un organillero con otra canción distinta."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "En un puestito de stickers, con el cabello cubriéndole la cara, hay una chica con un cárdigan color mostaza."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(bajito) …¿Vas a comprar o a mirar? Es que si miras mucho se gasta el sticker."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Estoy decidiendo cuál me define mejor."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Ese. El del gato con corbata. Es de alguien que siempre llega tarde."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Eso fue una agresión pasiva."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Fue una observación. Son cuarenta pesos, y te los tienes que ganar."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Pasa un camión de helados con bocina de cumbia a todo volumen. Lila se tapa un oído y encoge los hombros como si le dolieran los ruidos."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "El ruido me cansa. Todo me cansa un poco, pero el ruido más."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces vamos a hablar bajito, para que el mundo no se entere."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(casi sonríe) Eso estaría bien."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo tiene dos opciones: respetar el silencio, o sacar el celular para fotografiar el puesto, como cualquier turista entusiasta."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Comprar el sticker en silencio y preguntar: «¿Lo dibujaste tú?»",
+          "siguiente": "d3_lila_ok",
+          "efectos": {
+            "dinero": -40,
+            "energia": -3,
+            "dia": 0,
+            "afinidad": {
+              "lila": 4
+            }
+          }
+        },
+        {
+          "texto": "Sacar el celular y tomarle una foto al puesto sin preguntar.",
+          "siguiente": "d3_lila_bad",
+          "efectos": {
+            "dinero": 0,
+            "energia": -3,
+            "dia": 0,
+            "afinidad": {
+              "lila": -4
+            }
+          }
+        }
+      ]
+    },
+    "d3_lila_ok": {
+      "ilustracion": "mercado",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo saca un billete de cincuenta, lo deposita sobre el mostrador con delicadeza y se lleva el sticker del gato con corbata."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿Lo dibujaste tú?"
+        },
+        {
+          "hablante": "Lila",
+          "texto": "…Sí. Casi nadie pregunta eso."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Tiene un trazo muy seguro. Se nota que el gato sabe adónde va aunque llegue tarde."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(bajando la mirada, sonriendo) Lo hice en el Metro Viveros, en un cuaderno de una peluquería. Era lo único que tenía."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces el gato tiene historia. Eso lo hace valer más de cuarenta pesos."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Te debo diez de cambio. Ten."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Quédeselos para el siguiente gato, señorita."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Dime Lila. Y… gracias por no hablar fuerte."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "El organillero cambia de canción, pero esta vez suena un poco más suave. Parece que hasta la ciudad escuchó."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Si vuelves el próximo sábado, tendré uno nuevo. Con un perro con sombrero."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Vendré aunque me corran del trabajo."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(riéndose bajito) No digas eso. Mejor ven y ya."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d3_cierre"
+    },
+    "d3_lila_bad": {
+      "ilustracion": "mercado",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo levanta el celular con el entusiasmo de quien descubre un tesoro. Clic. La cámara suena fuerte, demasiado fuerte."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "No me tomes fotos sin preguntar."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Perdone, señorita, es que el puesto tiene una composición hermosa."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(se protege con el cárdigan, voz apenas audible) El puesto sí. Yo salgo en la foto."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "No era mi intención incomodarla."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Nadie nunca quiere incomodar. Y aun así pasa."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Un silencio incómodo se instala entre ambos, aplastado por el barullo del mercado: un vendedor de globos, un niño gritando, la cumbia del helado."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Borraré la foto de inmediato. Con todo respeto, mi error."
+        },
+        {
+          "hablante": "Lila",
+          "texto": "(viéndolo borrar) …Gracias. Pero hoy ya no tengo ganas de vender."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿Me permite al menos comprarle el sticker del gato?"
+        },
+        {
+          "hablante": "Lila",
+          "texto": "Mejor otro día. Hoy el gato también está cansado."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "Carmelo se aleja sin sticker y con la sensación de haber pisado un charco que no era de agua."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d3_cierre"
+    },
+    "d3_cierre": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "Narrador",
+          "texto": "Caminan los últimos metros de la Avenida Hidalgo. Los árboles de Coyoacán filtran un sol que ya no calienta, solo acaricia."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(hablándose a sí mismo) Dos mil cuatrocientos en el banco, seiscientos en la bolsa, y una pequeña victoria o una pequeña derrota. No sé cuál."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(por teléfono) ¿Y? ¿Cómo te fue con la chica de los stickers?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Ni yo mismo lo sé. Quizá esta ciudad es un tablero y yo todavía no entiendo las reglas."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "La ciudad no es un tablero, Melo. Es un tianguis. Todo se regatea y nadie sale ganando."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Qué filosofía tan ligera para un hombre tan pesado."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Pesado pero sincero. Oye, escucha: mañana te presento a alguien en la Roma. Se llama Dalia. Pinta, es sarcástica y tiene un humor negro como el café de esta oficina."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿Y por qué quisiera conocer a alguien con humor negro?"
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Porque la vida te lo va a poner de todos modos. Más vale saludarlo con una sonrisa."
+        },
+        {
+          "hablante": "Narrador",
+          "texto": "El celular de Carmelo vibra con un mensaje desconocido: «Mañana, a las 5, en la Roma. Trae pañuelo. —D.»"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(guardando el celular) Tragicomedia, nada más. Pero con buen vestuario."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d4_dalia"
+    },
+    "d4_dalia": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Colonia Roma, jueves por la tarde. Un café en la calle de Orizaba, con plantas colgando y una barista que te mira como si le debieras renta."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Me puse el saco de lino, el de los domingos. Si hoy no me luzco, por lo menos me veo bien perdiendo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(por mensaje) Compa, acuérdate: sonríe, no hables de tu jefe y, por Dios, no cuentes lo de la quincena que se te evaporó."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Llegaste puntual. Qué raro. Los hombres elegantes siempre llegan tarde para que los extrañen."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Yo llego a tiempo porque en el call center me descuentan hasta los suspiros."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Ja. Mi trabajo es peor: maquillo difuntos. Al menos mis clientes nunca se quejan del servicio."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces somos colegas. Yo también trato con gente que ya no tiene ganas de vivir, nomás que por teléfono."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Me caíste bien. No me lo tomes a mal, es un récord: llevo dos años sin que alguien me caiga bien."
+        },
+        {
+          "hablante": "",
+          "texto": "La barista deja la cuenta en la mesa: cuatro cafés, dos conchas y un pan de muerto fuera de temporada. Dalia te sostiene la mirada, esperando."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Dime algo honesto, Dandy. Algo que no le hayas dicho a nadie. Si me gusta, yo pago la siguiente ronda."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Mi corazón está más quebrado que el Periférico en hora pico, pero ahí sigo, circulando."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Contarle con humor negro lo de tu último desamor.",
+          "siguiente": "d4_dalia_ok",
+          "efectos": {
+            "dinero": -60,
+            "energia": -10,
+            "dia": 0,
+            "afinidad": {
+              "dalia": 3
+            }
+          }
+        },
+        {
+          "texto": "Presumir tus supuestos contactos y tu vida de lujo.",
+          "siguiente": "d4_dalia_bad",
+          "efectos": {
+            "dinero": -60,
+            "energia": -10,
+            "dia": 0,
+            "afinidad": {
+              "dalia": -2
+            }
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d4_dalia_ok": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Mi última novia me dejó con una nota en el refri: «Ya no aguanto que seas más guapo que yo». Lo peor es que yo no me ofendí, me dio la razón."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "(se ríe tan fuerte que la barista voltea) ¡No es cierto! Ay, perdón, es que en mi mundo las despedidas son más formales."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "La mía se llevó hasta el cargador del celular. Eso sí fue una tragedia, la batería estaba al dos por ciento."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Mira, te cuento un secreto: yo hablo con mis difuntos mientras los arreglo. Les cuento mi día. Son los únicos que no me interrumpen."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Pues yo te escucharía sin interrumpir. Bueno, con un par de interrupciones elegantes."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Eso ya es progreso. Hoy pago yo el pan de muerto, que si sigues contando chistes me va a dar hambre de más."
+        },
+        {
+          "hablante": "",
+          "texto": "Caminan hacia el Parque México. Los perros pasean a sus dueños y un organillero toca una cumbia que nadie le pidió."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Mañana me toca velorio en Iztapalapa. Si quieres acompañarme, te advierto que hay tamales y llanto, en ese orden."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Cuenta conmigo. Los tamales me conmueven más que las despedidas."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Anótalo, Dandy. Y no te me mueras antes, que no te voy a poder retocar con cariño."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d5_valeria"
+    },
+    "d4_dalia_bad": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Pues mira, conozco gente en Polanco, tengo un amigo que conoce al dueño de un yate y yo casi casi vivo en Lomas."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "¿Casi casi? ¿Eso queda en la línea del Metro o en tu imaginación?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Bueno, hay que pasar por Observatorio y después un camión... y otro. Pero es zona exclusiva."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Qué curioso, porque la cuenta la pagaste con tarjeta y te la rechazaron una vez antes de que llegara yo. Lo vi desde la ventana."
+        },
+        {
+          "hablante": "",
+          "texto": "Silencio. Hasta el molino de café parece guardar respeto."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Eso fue un error del banco. Una cosa sin importancia."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "No me molesta que no tengas dinero, Carmelo. Me molesta que creas que me iba a impresionar el yate."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Tienes razón. Me pasé de rosca. Es que cuando me pongo nervioso, el personaje se me desborda."
+        },
+        {
+          "hablante": "Dalia",
+          "texto": "Pues cuando estés listo para hablar sin disfraz, me escribes. Hoy pagas tu parte y yo la mía."
+        },
+        {
+          "hablante": "",
+          "texto": "Dalia se va entre las mesas, sin drama, como quien cierra un ataúd con cuidado. Te quedas con el pan de muerto frío y la dignidad tibia."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Primera lección de la semana: las mentiras tienen menos batería que mi celular."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d5_valeria"
+    },
+    "d5_valeria": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Polanco, viernes. Una cafetería de vidrio y mármol donde el agua mineral cuesta lo que tu comida del día."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(audio) Carmelo, es Valeria. Directora de finanzas. Si le gustas, te saco de la quincena eterna. Si no, nos vemos en la fonda de siempre."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Llegas tres minutos tarde. Aquí el tiempo cotiza en bolsa."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Perdone. Me detuvo un señor que vendía tamales en Reforma y me hizo una oferta de empleo."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "(media sonrisa) Qué conveniente. Siéntese, Dandy. Dicen que usted sabe vender ilusiones por teléfono."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Vendo planes de internet. Es lo mismo, pero con letras chiquitas."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Yo firmo contratos todo el día, y nunca alguien me ha mirado como usted mira esa taza. ¿Es curiosidad o hambre?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Ambas. El saco me lo prestó mi primo, pero las ganas son mías."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Honestidad con elegancia. Es una combinación que me cuesta encontrar en la ciudad."
+        },
+        {
+          "hablante": "",
+          "texto": "El mesero trae una carta con precios en letra cursiva, para que duelan más suave. Valeria te mira por encima de sus lentes de diseñador."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Pida lo que guste. Pero sepa que lo observo: lo que elige habla de usted."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces elijo con cuidado. Mi cartera y mi orgullo van en el mismo vagón del metro."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Pedir un café sencillo y proponer pagar a medias.",
+          "siguiente": "d5_valeria_ok",
+          "efectos": {
+            "dinero": -80,
+            "energia": -8,
+            "dia": 0,
+            "afinidad": {
+              "valeria": 3
+            }
+          }
+        },
+        {
+          "texto": "Pedir lo más caro del menú para aparentar.",
+          "siguiente": "d5_valeria_bad",
+          "efectos": {
+            "dinero": -350,
+            "energia": -8,
+            "dia": 0,
+            "afinidad": {
+              "valeria": -3
+            }
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d5_valeria_ok": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Un americano, por favor. Y pagamos a medias, que mi dignidad no soporta que me inviten dos veces en la vida."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Es la primera vez que un hombre me propone dividir la cuenta antes de que yo lo sugiera. Estoy genuinamente sorprendida."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Es que mi mamá decía: «hijo, quien no sabe pagar, no sabe agradecer»."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Su mamá tiene criterio. Yo vengo de una familia donde se heredaban deudas y apellidos, en ese orden."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces nos entendemos. Mis herencias son una colección de recibos de luz y una tía que cree en los horóscopos."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "(ríe bajito, sin querer) Mire, Carmelo, trabajo catorce horas diarias. Hace un año que no me río en un café."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Pues hoy se registra en el libro de milagros. Anótelo, que la CDMX no regala segundos de felicidad."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Quiero invitarlo a una cena el sábado. En mi terraza. Sin contratos, sin hojas de cálculo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Acepto. Aunque mi corbata va a tener que pedirle permiso a mi quincena."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "La corbata ya fue aprobada. Lo demás se negocia."
+        },
+        {
+          "hablante": "",
+          "texto": "Sales a la avenida Presidente Masaryk con las manos en los bolsillos y el pecho ligero. Un valet te llama «joven» y casi te sientes rico."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d5_cierre"
+    },
+    "d5_valeria_bad": {
+      "ilustracion": "cafe",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Tráigame el desayuno ejecutivo, la tarta de frutos rojos, un jugo de naranja de la casa y... ¿qué es eso de ahí? Eso también."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "(levanta una ceja) Ese platillo cuesta lo que un mes de su servicio de internet. Lo sé porque la estadística no miente."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Para mí es una bagatela. Siempre desayuno así... los lunes, o cuando me acuerdo."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Ajá. Dígame, ¿qué porcentaje de su sueldo representa esta mesa?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Eso... depende de la quincena. Y de cómo se porte el tipo de cambio."
+        },
+        {
+          "hablante": "",
+          "texto": "El mesero trae la cuenta. Es un papel pequeño con un número que parece un número de teléfono."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "No se preocupe, la pago yo. Pero no por generosidad. Por pena."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Perdóneme. Quise impresionarla y me salió un chiste caro."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "Me impresiona más quien sabe qué puede costear. Pensé que usted era distinto, Dandy."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Y lo soy. Distinto, endeudado y todavía con hambre."
+        },
+        {
+          "hablante": "Valeria",
+          "texto": "(se levanta, sin enojo, con frialdad educada) Tenga un buen fin de semana. Y revise su presupuesto."
+        },
+        {
+          "hablante": "",
+          "texto": "La ves alejarse entre mesas de cristal. Te quedas con tu tarta de frutos rojos y el sabor amargo de lo que pudo ser."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d5_cierre"
+    },
+    "d5_cierre": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Anochece sobre Reforma. El Ángel brilla como trofeo de una liga a la que nunca has jugado."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Dos citas en dos días. Mi sistema nervioso necesita una concha y un abrazo."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(llamada) ¿Cómo te fue, galán? Dime que no la regaste."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "La regué un poquito. O la cultivé, depende de cómo lo cuentes."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Mira, ya llevas el rollo. Mañana en el call center Barrera quiere hablar contigo. Trae cara de jefe en martes."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¿Qué quiere ahora? ¿Que le venda internet a los muertos de Dalia?"
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Quiere que cubras el turno de la noche. Pagan doble, pero a cambio de tu sueño y tus ganas de vivir."
+        },
+        {
+          "hablante": "",
+          "texto": "El celular vibra con un mensaje desconocido: «Esta noche canto en Garibaldi. Si quiere escucharme, ya sabe dónde. R.»"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Rosy. La del mariachi con voz de terciopelo. Beto, creo que el destino me quiere ocupado."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "El destino te quiere sin dormir. Tú decides si lo complaces."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Si el amor no trasnocha, no vale la pena. Voy para allá."
+        },
+        {
+          "hablante": "",
+          "texto": "Tomas el metro hacia la plaza. El vagón va lleno de gente cansada, pero tú sientes que la ciudad te empuja hacia algo."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d6_rosy"
+    },
+    "d6_rosy": {
+      "ilustracion": "antro",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Plaza Garibaldi, medianoche. Las trompetas pelean con los vendedores de elotes y todos pierden con orgullo."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "(desde el escenario, entre acordes) ¡Esta va para el caballero del saco de lino, que llegó más perdido que turista en la Merced!"
+        },
+        {
+          "hablante": "",
+          "texto": "El público se ríe. Tú sonríes de lado, como te enseñó el espejo del baño del call center."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "(baja del escenario, con la guitarra colgando) Carmelo, ¿verdad? Me dijeron que vendes sueños por teléfono."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Vendo megas, señorita. Los sueños los regalo, sin letras chiquitas."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Qué bueno, porque yo vivo de cantar penas ajenas y ya me cansé de las mías."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Pues cante las mías, que son más baratas. Yo invito el tequila."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Aquí el tequila no se invita, se comparte. Es regla de la plaza."
+        },
+        {
+          "hablante": "",
+          "texto": "Un mesero deja dos caballitos y una cuenta que no se atreve a mirarte a los ojos."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Dime la verdad: ¿qué haces un viernes por la noche cuando no estás conquistando mujeres en cafés elegantes?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Veo el techo de mi cuarto y le canto a las goteras. Sin su talento, claro."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Pues hoy me acompañas en una canción. Si desafinas, la gente te perdona; si lo haces con estilo, te aplauden."
+        },
+        {
+          "hablante": "",
+          "texto": "El mariachi te mira. La multitud espera. Tu corazón hace un redoble que no estaba en el programa."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Subir al escenario y cantar con ella, sin miedo al ridículo.",
+          "siguiente": "d6_rosy_ok",
+          "efectos": {
+            "dinero": -40,
+            "energia": -15,
+            "dia": 0,
+            "afinidad": {
+              "rosy": 3
+            }
+          }
+        },
+        {
+          "texto": "Negarte y excusarte con que mañana trabajas temprano.",
+          "siguiente": "d6_rosy_bad",
+          "efectos": {
+            "dinero": 0,
+            "energia": -5,
+            "dia": 0,
+            "afinidad": {
+              "rosy": -2
+            }
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d6_rosy_ok": {
+      "ilustracion": "antro",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Si me voy a hacer el ridículo, que sea con una buena compañía. Vamos, señorita."
+        },
+        {
+          "hablante": "",
+          "texto": "Subes al escenario con el saco arrugado y la voz medio quebrada. El guitarrón marca el compás y tú entras con una ranchera que ni recordabas saber."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "(cantando, a tu oído) Tienes oído de taquero, pero corazón de poeta. Sigue."
+        },
+        {
+          "hablante": "",
+          "texto": "Desafinas en el estribillo. La plaza ruge de risa, alguien grita «¡Otra!» y una señora te lanza un bolillo, probablemente con cariño."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(al terminar, jadeando) Creo que acabo de perder la poca dignidad que me quedaba."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Al contrario. La acabas de ganar. Aquí la dignidad es cantar aunque se te quiebre la voz."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Entonces mi dignidad está en rebaja, con descuento del noventa por ciento."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "(ríe, con los ojos brillando) Mira, esta ciudad nos come a todos. Yo canto para que me escuchen antes de que me coman."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Yo te escucho. Y si me comen, que me coman sentado en una mesa de Garibaldi."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Tengo la tarde del domingo libre. Pozole en la casa de mi abuela, en Tepito. ¿Te animas?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Si hay pozole, me animo hasta con la abuela de jurado."
+        },
+        {
+          "hablante": "",
+          "texto": "Sales de la plaza con el eco de las trompetas en la cabeza y un número de teléfono escrito en una servilleta."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d7_cami"
+    },
+    "d6_rosy_bad": {
+      "ilustracion": "antro",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Le agradezco, pero mañana tengo turno temprano y no quiero dañar la voz con tanto humo."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "(sin sonreír) La voz no se daña con humo, Carmelo. Se daña con miedo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Es que prefiero no hacer el ridículo en público. Tengo una reputación que cuidar, aunque sea imaginaria."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Yo vivo del ridículo. Si no me atreviera, estaría vendiendo seguros en Insurgentes."
+        },
+        {
+          "hablante": "",
+          "texto": "El mariachi se queda quieto con la trompeta en la mano. Alguien tose. El tequila se calienta sobre la mesa."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "No era mi intención ofenderla. Solo que... me da pena."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Pena es dejar pasar lo bonito por no ensuciarse el saco. Pero tú sabrás."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Quizá otro día me anime. Cuando el pecho me pese menos."
+        },
+        {
+          "hablante": "Rosy",
+          "texto": "Si el pecho te pesa, es porque cargas cosas que no son tuyas. Piénsalo."
+        },
+        {
+          "hablante": "",
+          "texto": "Rosy regresa al escenario, y su voz se alza como si te hablara solo a ti, aunque no te mire. Pagas el tequila, dejas propina y te vas con el estómago en nudo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Dos citas buenas, una regular y esta, que se me escapó por cobarde. Pero la ciudad sigue, y yo con ella."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d7_cami"
+    },
+    "d7_cami": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Séptimo día. El aire acondicionado del call center suena como un camión de basura con gripa. Carmelo se acomoda el nudo de la corbata, porque aquí el único que tiene corbata es él y el extintor."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Dandy, ¿ya viste tu estadística? Dos mil llamadas y nomás una persona te dio las gracias. Y era una grabadora."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Cami, la elegancia no se mide en llamadas, se mide en estilo. Además, esa grabadora tenía muy buena dicción."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Qué payaso eres. Oye, en serio: me dejaron a mí tu turno de la tarde porque Barrera dice que andas «distraído». ¿Es por alguna chica?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Por varias. Y ahí está el problema: todas me contestan los mensajes, menos mi quincena."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(desde el cubículo de al lado, sin quitarse los audífonos) Ya dile a Cami lo del jueves, wey, que se está ahogando en el vaso."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "¿Qué del jueves? Suelta, que en la Narvarte no hay secretos, hay puro chisme con aguas frescas."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Que me debo tres mil pesos, una cita en Polanco y dos explicaciones. En ese orden de angustia."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Mira, yo te echo la mano con el turno, pero me cobras en tacos de suadero de la esquina de Cuauhtémoc. Y me dices la verdad, sin poesía."
+        },
+        {
+          "hablante": "",
+          "texto": "Cami lo mira con esa ceja de colega que ya vio demasiado. Detrás, el reloj marca la hora de comida y Barrera asoma la cabeza como tiburón de oficina."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Decirle la verdad completa, sin poesía",
+          "siguiente": "d7_cami_ok",
+          "efectos": {
+            "dinero": 0,
+            "energia": -5,
+            "dia": 0,
+            "afinidad": {
+              "cami": 6
+            }
+          }
+        },
+        {
+          "texto": "Inventar una historia de millonario incomprendido",
+          "siguiente": "d7_cami_bad",
+          "efectos": {
+            "dinero": 0,
+            "energia": -5,
+            "dia": 0,
+            "afinidad": {
+              "cami": -4
+            }
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d7_cami_ok": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "La verdad es esta, Cami: soy un hombre elegante con saldo de indigente. Me visto como si tuviera yate y vivo con tres pesos y una promesa."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "(suelta una carcajada que se oye hasta Supervisión) Eso sí me lo creo. Por fin un dandy honesto."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Me da pena. Las chicas ven al caballero del traje, no al que cuenta monedas en el Metro Insurgentes."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Pues a mí me cae mejor el que cuenta monedas. El otro se me hace cuento de telenovela."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Ya ven, hasta en el call center hay terapia gratis. Falta que Barrera nos dé galletas."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "(apareciendo de la nada) Galletas no, productividad. Carmelo, a mi oficina. Cami, usted también, para que no se haga la sorprendida."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "(en voz baja) Tú ni te preocupes. Si te regaña, yo digo que fue mi culpa. Por los tacos, nomás."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Cami, usted es la única persona en este edificio que merece una corbata. Se la presto."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Quédatela, que contigo luce más. Tú tienes cara de funeral elegante."
+        },
+        {
+          "hablante": "",
+          "texto": "Salen del turno con el sol bajando sobre Insurgentes. Carmelo se siente un poco menos solo, y un poco más pobre. La calle los espera."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d8_asalto"
+    },
+    "d7_cami_bad": {
+      "ilustracion": "callcenter",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Cami, la verdad es que soy heredero de una familia de hoteleros veracruzanos. Trabajo aquí por experiencia social, como un príncipe incógnito."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "¿Hoteleros? ¿Los del motel de la carretera a Puebla?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Hoteles boutique. De adobe. Con alberca en forma de guitarra."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(riendo bajito) Wey, no. No le sigas, se te nota el sudor de mentira."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "A ver, entonces préstame doscientos pesos, heredero. Para la comida. Mañana te los regreso con intereses de hotelera."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Ah… este… es que mi dinero está en una cuenta, en Suiza, o sea… en un fideicomiso."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Ya, Carmelo. Ya. Me caías bien porque eras payaso, no porque fueras mentiroso. Son cosas distintas."
+        },
+        {
+          "hablante": "Barrera",
+          "texto": "(pasando) Carmelo, si usted tiene un fideicomiso, yo tengo un yate. Su turno empieza en cinco minutos."
+        },
+        {
+          "hablante": "Cami",
+          "texto": "Pues ahí quedó. Suerte con tu alberca de guitarra."
+        },
+        {
+          "hablante": "",
+          "texto": "Cami se va con los audífonos puestos y sin voltear. La tragedia, en el call center, siempre llega con música de espera."
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo sale a la calle con el orgullo hecho bolita en la bolsa del saco."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d8_asalto"
+    },
+    "d8_asalto": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Atardecer en la calle de Insurgentes Sur. Los puestos de elotes humean, un organillero toca una canción triste a media cuadra y el micro pasa llenando la banqueta de gente."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(para sí) Un hombre sin dinero camina con elegancia. Un hombre con dinero camina con prisa. Yo voy con las dos."
+        },
+        {
+          "hablante": "",
+          "texto": "Dos tipos con sudadera se le cruzan. Uno trae la mano metida en la bolsa; el otro, una sonrisa que no combina con la cuadra."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "Joven, ¿qué onda? Buenas tardes. Sáquese el celular y la cartera, tranquilito, que no queremos hacer drama."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Caballeros, hay un error. Soy un hombre de modales. Lo que traigo en la cartera es una tarjeta del Metro y un recibo."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "Eso dicen todos. Nomás que ese saco se ve caro, y ese reloj también."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "El reloj es de utilería, el saco es de mi tío y la corbata, de una tienda de la Merced. Pero le aseguro que todo es de excelente corte."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "(al otro) Este wey está más loco que nosotros. A ver, rápido, que viene la patrulla de los chismes."
+        },
+        {
+          "hablante": "",
+          "texto": "Un perro callejero ladra. Una señora con bolsas del mercado cruza la acera sin mirar, porque en la CDMX uno aprende a ver sin ver."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(pensando) El celular tiene los mensajes de Lila, Dalia, Rosy y Valeria. Y el de Cami, que pidió tacos. No voy a perder todo eso hoy."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "¿Qué onda? ¿Va a soltar o va a platicar?"
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Entregar el celular y la cartera con elegancia",
+          "siguiente": "d8_entrega",
+          "efectos": {
+            "dinero": -150,
+            "energia": -5,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Salir corriendo hacia el Metro",
+          "siguiente": "d8_corre",
+          "efectos": {
+            "dinero": 0,
+            "energia": -20,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Plantarles cara y negociar con labia",
+          "siguiente": "d8_resiste",
+          "efectos": {
+            "dinero": -60,
+            "energia": -10,
+            "dia": 0,
+            "afinidad": {}
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d8_entrega": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Aquí tiene, caballero. Con mucho gusto. Y por favor trátelo bien: tiene una grieta, pero es de familia."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "(revisando la cartera) Joven, aquí hay ciento cincuenta pesos. ¿Qué le pasa? ¿Así anda por la vida?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Con dignidad, que es lo único que no se devalúa."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "Pues se ve que sí se devalúa. Tome, le dejo el recibo, que no es mío."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Le agradezco la cortesía. Si algún día necesita un traje, yo conozco a un señor en la Lagunilla."
+        },
+        {
+          "hablante": "",
+          "texto": "Los asaltantes se van entre risas y el micro. El organillero toca más fuerte, como si le diera el pésame."
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo se queda parado. Le tiemblan las manos, pero se arregla la corbata, porque la tragedia puede esperar, el estilo no."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(por mensaje, que Carmelo lee en un teléfono prestado) ¿Todo bien, wey? Cami me contó que saliste con cara de acta de defunción."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Perdí el teléfono, la cartera y la mitad de la semana. Pero conservé el saco."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Tonto, pero tienes prioridades. Ve al banco mañana y arreglamos lo que se pueda."
+        },
+        {
+          "hablante": "",
+          "texto": "Sin celular, ninguna chica puede escribirle. Por primera vez en siete días, el silencio es completo."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d9_dinero"
+    },
+    "d8_corre": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "(retrocediendo) Caballeros, un momento… ¡mi madre me espera en el Metro!"
+        },
+        {
+          "hablante": "",
+          "texto": "Y sale corriendo. Los mocasines italianos de a ciento veinte pesos resbalan sobre la banqueta mojada del tianguis."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "¡Ey! ¡Regrese, joven! ¡No sea ingrato!"
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo esquiva un carrito de tamales, salta una coladera y casi derriba a un vendedor de globos."
+        },
+        {
+          "hablante": "Vendedor",
+          "texto": "¡Fíjese, joven! ¡Esos globos son de helio!"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "¡Los compensaré, buen hombre! ¡Con mi eterna gratitud!"
+        },
+        {
+          "hablante": "",
+          "texto": "Baja las escaleras del Metro de tres en tres. Los dos tipos lo pierden entre el gentío de las seis de la tarde."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(jadeando, recargado en la pared) Cuarenta minutos de sudor, un tobillo torcido, ni un peso perdido. Aquí hay una lección, pero no sé cuál."
+        },
+        {
+          "hablante": "",
+          "texto": "Una señora le ofrece su asiento. Otro pasajero le pasa un pañuelo. La CDMX es bruta, pero tiene corazón."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(por mensaje) ¿Escapaste? Eres un héroe. Un héroe ridículo, pero héroe."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Beto, necesito una cosa: que nadie me hable de correr hasta el lunes."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d9_dinero"
+    },
+    "d8_resiste": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Señores, permítanme hablar como hombre de negocios. Tengo una propuesta que les conviene."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "¿Ahora resulta que el asaltado negocia?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "En el call center me enseñaron a retener clientes. Ustedes son clientes potenciales. Les ofrezco sesenta pesos y mi amistad."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "(al otro) Este wey ya me cayó bien. Cuánta labia. ¿Dónde trabaja?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "En un lugar donde nos tratan peor que ustedes a mí. Pero con aire acondicionado."
+        },
+        {
+          "hablante": "Asaltante",
+          "texto": "Va. Sesenta pesos y el reloj de utilería. El celular se queda. Y le damos un consejo: no ande tan elegante por esta calle."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Tomaré nota. Aunque debo aclarar que la elegancia no se negocia."
+        },
+        {
+          "hablante": "",
+          "texto": "Los dos se alejan riendo, con el reloj falso y los sesenta pesos. Carmelo respira hondo y descubre que le sudan hasta las orejas."
+        },
+        {
+          "hablante": "",
+          "texto": "Una señora de la fonda cercana le grita desde su puesto de quesadillas."
+        },
+        {
+          "hablante": "Señora",
+          "texto": "¡Mijo, ven, siéntate! Te regalo un agua de jamaica, que te ves blanco. Eso estuvo de película."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Gracias, señora. Es el trato más generoso que he recibido en toda la tarde."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d9_dinero"
+    },
+    "d9_dinero": {
+      "ilustracion": "banco",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Mediodía en la sucursal de Insurgentes. La fila avanza como si cada cliente tuviera que firmar la Constitución."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "(mirando el número en pantalla) Tengo el 187. Van en el 62. En este ritmo, mi nieto cobra la quincena."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Siguiente. Joven, ¿en qué le puedo ayudar?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Verá, señorita, necesito cuidar mis finanzas con el mismo cariño con que cuido mi corbata. Hay deudas, hay citas y hay un cumpleaños de por medio."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Aquí dice que tiene un adeudo de tres mil pesos en su tarjeta y una cuenta con ochocientos."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Ochocientos pesos con muchísima personalidad."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Puede pagar el mínimo, abonar a la tarjeta o hacer otra cosa con ese dinero. Usted decide. Pero si me pregunta, yo compraría ropa nueva. Ese saco ya ha visto guerras."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "(que lo acompaña, susurrando) Wey, la cajera tiene razón. Y la cita en Polanco es en dos días."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Beto, tengo que escoger entre la tranquilidad, el crédito y el estilo. Es como elegir entre mis tres hermanos."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Pues escoge rápido, que la fila de atrás ya suspira."
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo respira, mira la ventanilla y siente que el destino, otra vez, le pasa la factura."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Pagar la deuda de la tarjeta con todo",
+          "siguiente": "d9_paga",
+          "efectos": {
+            "dinero": -800,
+            "energia": 0,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Abonar un poco y quedarse con aire",
+          "siguiente": "d9_tarjeta",
+          "efectos": {
+            "dinero": -300,
+            "energia": 0,
+            "dia": 0,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Gastar en ropa nueva para la cita",
+          "siguiente": "d9_ropa",
+          "efectos": {
+            "dinero": -500,
+            "energia": 0,
+            "dia": 0,
+            "afinidad": {
+              "valeria": 4
+            }
+          }
+        }
+      ],
+      "siguiente": ""
+    },
+    "d9_paga": {
+      "ilustracion": "banco",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Señorita, pague todo lo que pueda. Mi conciencia ya no cabe en este saco."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Listo. Saldo en cero. Se lo imprimo, para que lo enmarque."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Lo colgaré junto a mi diploma de dandy honorario."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Wey, te quedaste sin un peso. ¿Con qué vas a invitar a Valeria al restaurante?"
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Con la mirada. Y con una sonrisa de hombre sin deudas, que en esta ciudad es un lujo mayor."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Qué bonito habla. Nadie había llorado de alegría en esta ventanilla, joven. Normalmente lloran por los recargos."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Hoy lloro con estilo. Mañana, de hambre."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Yo te invito unos tacos de canasta, pero que conste que es un préstamo con intereses."
+        },
+        {
+          "hablante": "",
+          "texto": "Salen del banco con la ligereza de quien ya no debe nada y la inquietud de quien ya no tiene nada."
+        },
+        {
+          "hablante": "",
+          "texto": "En la banqueta, el vendedor de tamales los saluda, y por primera vez Carmelo no siente que lo persiguen."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d10_cita"
+    },
+    "d9_tarjeta": {
+      "ilustracion": "banco",
+      "lineas": [
+        {
+          "hablante": "Carmelo",
+          "texto": "Un abono prudente, señorita. Lo suficiente para que la tarjeta no me denuncie, pero no tanto para que mi cartera me abandone."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Abono de trescientos aplicado. Le queda un adeudo y un saldo muy honesto."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Honesto es la palabra. Mi cuenta nunca ha mentido."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Es un buen término medio, wey. Ni rico ni quebrado. Eres clase media con aspiraciones."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Clase media con corbata de seda. Que no se nos olvide el detalle."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Si quiere, le sugiero abrir una cuenta de ahorro. Con cincuenta pesos al mes puede juntar para algo bonito."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Cincuenta pesos al mes. ¡Qué fortuna! Con eso, en cuatro años, compro un lazo para la corbata."
+        },
+        {
+          "hablante": "Cajera",
+          "texto": "Pues más vale lazo en mano que corbata volando."
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo sale sin ganar ni perder; el equilibrio, en el fondo, es otra forma de la tragicomedia."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Ya, vámonos. Si no, la cita se te hace tarde y la cajera te contrata de asesor."
+        },
+        {
+          "hablante": "",
+          "texto": "En el Metro, entre empujones, planea qué decirle a Valeria sin sonar a quien cuenta cada peso."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d10_cita"
+    },
+    "d9_ropa": {
+      "ilustracion": "mercado",
+      "lineas": [
+        {
+          "hablante": "",
+          "texto": "Mercado de Coyoacán, sábado. Entre puestos de flores, tostadas y artesanías, hay un local de ropa de segunda con ínfulas de boutique."
+        },
+        {
+          "hablante": "Vendedor",
+          "texto": "¡Joven! ¿Busca saco? Tengo uno de lino de un señor de Las Lomas que se murió, pero con muy buena salud."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Eso suena a historia, no a descuento. Quiero ver cuánto vale la elegancia con pasado."
+        },
+        {
+          "hablante": "Vendedor",
+          "texto": "Cuatrocientos. Pero como lo veo con tanta cara de dandy, se lo dejo en trescientos cincuenta con pañuelo."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Trescientos cincuenta y una mancha pequeña que no se note. Perfecto. Y zapatos, si tiene."
+        },
+        {
+          "hablante": "Vendedor",
+          "texto": "Tengo unos bicolor de una tienda de Polanco. Un poco gastados, pero con alma italiana."
+        },
+        {
+          "hablante": "Beto",
+          "texto": "Wey, vas a parecer ministro de los años cincuenta. A Valeria le va a encantar."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "No busco gustarle, busco no ser olvidado. Hay una diferencia sutil."
+        },
+        {
+          "hablante": "Vendedor",
+          "texto": "Joven, aquí hay un espejo. Mírese."
+        },
+        {
+          "hablante": "",
+          "texto": "Carmelo se mira. El saco le queda como si lo hubieran cosido sobre sus dudas. Por un segundo, el espejo le devuelve a un hombre que casi se cree."
+        },
+        {
+          "hablante": "Carmelo",
+          "texto": "Me lo llevo. Y si ese señor de Las Lomas me está viendo desde el cielo, que sepa que lo cuidaré."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d10_cita"
+    },
+    "d10_cita": {
+      "ilustracion": "parque",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Domingo en el Parque México, Condesa. Hay perros con más ropa que tú, un señor vendiendo globos de Pikachu pirata y un sol que no perdona la gabardina."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Dicen que el elegante nunca suda. Mentira. Estoy sudando hasta la corbata, pero con estilo."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(por mensaje) Güey, ¿ya estás en el parque? Acuérdate: no le cuentes a una lo que le dijiste a la otra. Y respira, que pareces tamal de elote."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "Te traje un café de olla en termo. Es que vi que llevas tres días sobreviviendo a base de Gansito y puro orgullo."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "El Gansito es un grupo alimenticio. Pero acepto el café. Me estás cuidando y no sé dónde ponerme las manos."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(sonríe, bajito) Ponlas en el termo. Está caliente. Así tienes algo que hacer con ellas."
+        },
+        {
+          "hablante": "DALIA",
+          "texto": "(mensaje) Mira nomás, el galán de Coyoacán en la Condesa. Qué bonito se ve cuando cree que nadie lo está viendo. Tranquilo, no te vigilo. Solo te adivino."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "El teléfono vibra otra vez. Es un chat de grupo que no existe todavía, pero que ya te da miedo."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Lila, te soy sincero: hace meses que no me siento tan tranquilo. Y hace meses que no estoy tan endeudado. Las dos cosas a la vez, imagínate."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "Eso es lo más honesto que me has dicho. Ven, siéntate en el pasto. Si te ensucias el pantalón, yo te lo plancho. Bueno, no. Pero te presto mi cárdigan."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Cae la tarde sobre las jacarandas pelonas de noviembre. Lila te mira como quien no quiere que termine el día. Tú decides cómo termina."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Invitarla a tu cuarto, con respeto y con música baja",
+          "siguiente": "d10_intimo",
+          "efectos": {
+            "dinero": -150,
+            "energia": -10,
+            "dia": 0,
+            "afinidad": {
+              "lila": 10
+            }
+          }
+        },
+        {
+          "texto": "Caminar juntos hasta el metro y despedirse con calma",
+          "siguiente": "d11_conflicto",
+          "efectos": {
+            "dinero": -30,
+            "energia": -5,
+            "dia": 1,
+            "afinidad": {
+              "lila": 5
+            }
+          }
+        }
+      ],
+      "siguiente": "d11_conflicto"
+    },
+    "d10_intimo": {
+      "ilustracion": "recamara",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Tu cuarto en la colonia Doctores: una cama, un burro de planchar, un traje colgado como si fuera un invitado de honor. Y un foco que parpadea cuando le da la gana."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Perdona el desorden. Es que estoy en una etapa minimalista. Involuntaria. Por la deuda."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(mirando el traje) Qué bonito está. Tienes mejor clóset que yo. Y yo ni clóset tengo, tengo una silla con ropa."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Esa silla es el clóset de todos, Lila. Es una institución nacional."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(ríe, y de pronto se pone seria) Oye, no quiero que esto sea una carrera ni un trámite. Si en algún momento quieres parar, me dices. Y si yo quiero parar, te lo digo. Así de fácil."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Así de fácil. Aunque a mí nunca me ha salido nada fácil. Ni el teléfono del banco."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Apagas la luz. El foco, por una vez, decide colaborar. Afuera pasa el camión de la basura con su campana de siempre: «¡la basura, la basura!». Nada arruina más un momento romántico, y nada lo hace más chilango."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(en voz baja, riendo) ¿Eso es música ambiental? Porque está muy barroca."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Es el soundtrack oficial de mi vida. Cuarenta años de tragicomedia con campana."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Por la mañana huele a café y a pan dulce. Lila ya se despertó antes y dejó una nota con un dibujo tuyo: un dandy con ojeras y una concha en la mano."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(nota) «Gracias por cuidarme. Yo también te cuido. No me debes nada. Bueno, un desayuno.»"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Por primera vez en meses no revisé el saldo antes de levantarme. Qué cosa más extraña. Qué cosa más buena."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "d11_conflicto"
+    },
+    "d11_conflicto": {
+      "ilustracion": "oficina",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Lunes, 8:55 a.m., piso 14 del call center en Insurgentes. Huele a café quemado, a desesperanza y a alfombra industrial. Los audífonos te esperan como una soga amable."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "Buenos días, Carmelo. Lo veo muy fresco para ser lunes. Eso o ya se aprendió el truco de dormir con los ojos abiertos. Pase a mi oficina, por favor."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(Ya me cargó el payaso. Debe ser por las llamadas, o por la corbata, o por existir.) Con gusto, licenciado."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "Tengo un reporte que dice que usted usó el teléfono de la empresa para llamadas personales. Y que, además, a una de esas personas le dijo que su nombre era Gerardo. Dígame, ¿quién es Gerardo?"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Es... una identidad de trabajo. Un seudónimo comercial. Muy corporativo, licenciado."
+        },
+        {
+          "hablante": "CAMI",
+          "texto": "(asoma por la puerta, con cara de póker) Carmelo, te busca el cliente del reporte 4482. Dice que si no le contestas, va a llamar a Profeco, a la presidenta y a su comadre."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "Señorita Camila, estamos en junta. Aunque, pensándolo bien, quédese. Usted es colega suya, ¿no? Ayúdeme a entender cómo un hombre tan elegante puede ser tan desordenado."
+        },
+        {
+          "hablante": "CAMI",
+          "texto": "(sin mirarlo) Yo solo sé que este señor me prestó su pluma hace un mes y todavía me la debe. Pero también me ha cubierto el turno tres veces. Es un cabrón, pero es mi cabrón. Perdón, licenciado."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "(pausa larga, se acomoda la corbata) Mire, Carmelo. Yo no soy el malo de esta historia. Soy el que firma los cheques. Si quiere conservar su puesto, necesito que decida qué prioridad tiene en esta vida. Porque no se puede estar en la cama, en el parque y en la oficina al mismo tiempo."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Eso es muy poético, licenciado. Pero tiene razón. Nadie me lo había dicho tan claro, ni mi mamá."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(mensaje) Güey, ¿cómo vas? Dime que no te corrieron. Dime que sí te pagaron la quincena. Dime algo, por lo que más quieras."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Tres pantallas, tres reproches y un café que ya no está caliente. Tu plan era sencillo: no mentir demasiado. El plan, por supuesto, no funcionó."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Confesarle todo a Barrera y pedir una segunda oportunidad",
+          "siguiente": "d12_final",
+          "efectos": {
+            "dinero": -200,
+            "energia": -15,
+            "dia": 1,
+            "afinidad": {
+              "cami": 8
+            }
+          }
+        },
+        {
+          "texto": "Inventar una excusa elegante y salir del paso",
+          "siguiente": "d12_final",
+          "efectos": {
+            "dinero": 0,
+            "energia": -10,
+            "dia": 1,
+            "afinidad": {
+              "cami": -5
+            }
+          }
+        }
+      ],
+      "siguiente": "d12_final"
+    },
+    "d12_final": {
+      "ilustracion": "calle",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Plaza Garibaldi, medianoche. Los mariachis afinan, el tequila corre y una voz que conoces canta «Cielito lindo» con una sinceridad que duele. Es Rosy, y te está viendo."
+        },
+        {
+          "hablante": "ROSY",
+          "texto": "(termina la canción, baja del escenario) ¿Ves lo que provocas, Carmelo? Cantas bonito en tu cabeza, pero a la hora de la verdad llegas tarde a tu propio concierto."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Rosy, no empieces con metáforas, que hoy ando muy literal. Ando debiendo, ando cansado y ando perdido. Tres cosas que empiezan con «an»."
+        },
+        {
+          "hablante": "DALIA",
+          "texto": "(aparece entre la gente, con un cigarro apagado en los dedos) Qué casualidad, la cantante y el dandy. Cuánto cliché junto. ¿Ya les dijiste que los dos son tus favoritos, o quieres que yo se los explique con humor negro?"
+        },
+        {
+          "hablante": "VALERIA",
+          "texto": "(llegando en un taxi, impecable) Carmelo, necesito una respuesta antes de que acabe la semana. No es presión, es agenda. Los adultos respetamos las agendas."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(más atrás, con el cárdigan en los brazos) Yo no vine a pelear. Vine a decirte que estés donde estés, estés con quien estés, quiero que seas tú. Y ya."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(corriendo, sin aliento) ¡Alto, alto! Güey, esto parece cierre de telenovela. Nada más falta que aparezca tu mamá con el rebozo y diga «yo te lo advertí»."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Escúchenme todos. Nunca fui el hombre que fingía ser. Fui un tipo que quería caer bien, y para eso usó un traje caro y una deuda más cara todavía. Hoy me toca decidir quién soy."
+        },
+        {
+          "hablante": "ROSY",
+          "texto": "(le agarra la mano) Mi vida, elijas lo que elijas, hazlo cantando. Que se oiga hasta Tlatelolco."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Los mariachis callan. Un ambulante deja de vender elotes. Hasta la luna se queda quieta, esperando. Esta es la noche del día 12, y todo lo que hiciste hasta aquí decide lo que sigue."
+        }
+      ],
+      "opciones": [
+        {
+          "texto": "Elegir con honestidad y pedir perdón a todas",
+          "siguiente": "d12_fin_good",
+          "efectos": {
+            "dinero": 0,
+            "energia": -10,
+            "dia": 1,
+            "afinidad": {
+              "lila": 10,
+              "rosy": 5
+            }
+          }
+        },
+        {
+          "texto": "No elegir a nadie y caminar solo hacia el metro",
+          "siguiente": "d12_fin_solo",
+          "efectos": {
+            "dinero": 0,
+            "energia": -5,
+            "dia": 1,
+            "afinidad": {}
+          }
+        },
+        {
+          "texto": "Seguir mintiendo, a ver si el chiste aguanta una noche más",
+          "siguiente": "d12_fin_bad",
+          "efectos": {
+            "dinero": -300,
+            "energia": -20,
+            "dia": 1,
+            "afinidad": {
+              "lila": -15,
+              "dalia": -10,
+              "valeria": -10
+            }
+          }
+        }
+      ],
+      "siguiente": "d12_fin_solo"
+    },
+    "d12_fin_good": {
+      "ilustracion": "casa",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Seis meses después. Una casita en Coyoacán con maceta de gitanilla en la entrada y un gato que se cree dueño del lugar. En la puerta, un letrero hecho a mano: «Los Dandys, tocar con cariño»."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(desde la cocina) ¿Ya pagaste la luz? Y no me digas «ahorita lo resuelvo», que ese es el himno nacional de esta casa."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Pagada, firmada y sellada. Y también la tarjeta Zafiro, la que me tenía preso. Hoy me siento tan libre que hasta saludé al señor del tamal."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "Qué orgullo. Te voy a dibujar con una medalla. Una chiquita, de hojalata, de las que dan en el kínder."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(entrando con una bolsa de pan) Güey, me debías quinientos pesos y ya me los pagaste. Estoy tan emocionado que voy a llorar en tu sala. ¿Puedo llorar en tu sala?"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Si lloras, que sea en la cocina. La sala es zona de sillón limpio."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Barrera te dio una segunda oportunidad. No es un ascenso, pero sí un escritorio cerca de la ventana, y para un call center eso es la Riviera Maya."
+        },
+        {
+          "hablante": "CAMI",
+          "texto": "(por videollamada) Te guardé tu pluma, dandy. La que me prestaste. Ahora es mía por derecho de abandono. ¿Cuándo vienes a verme a la Narvarte?"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "El domingo, con pastel de tres leches. Pero el pastel lo pagas tú, que ahora soy un hombre con presupuesto."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(sentándose junto a él) Oye, Carmelo. ¿Sabes qué es lo más bonito de todo esto? Que no tuviste que ser perfecto. Solo tuviste que ser tú, aunque te sudara la corbata."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Ser yo me salió caro. Pero ya lo pagué. Y me quedó cambio."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Afuera suena el silbato del carrito de camotes. Adentro, un hombre elegante se quita los zapatos sin miedo a que se le vea el calcetín. Fin de la tragicomedia. Comienza la vida."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "FIN"
+    },
+    "d12_fin_solo": {
+      "ilustracion": "casa",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Seis meses después. Un departamento de un solo cuarto en la colonia Portales, con un ventilador que tose y una ventana que da a un tendedero ajeno. El traje cuelga limpio, pero ya no es el protagonista."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(frente al espejo) Buenos días, licenciado Carmelo. Hoy toca desayunar sin deuda, sin mentira y sin audiencia. Nadie lo aplaude, pero tampoco lo juzga."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(llamada) Güey, me dijo Lila que te vio en el mercado comprando jitomates con una cara de monje budista. ¿Estás bien o ya te mudaste a la sierra?"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Estoy bien, Beto. Estoy raro, pero bien. Es la primera vez que sé cuánto dinero tengo en la cartera sin sacar la calculadora."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "Qué elegancia. Qué soledad. Qué todo. Oye, ¿no te dan ganas de escribirle a alguien?"
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Sí. A todas. Pero luego recuerdo que merecen a alguien que no use el teléfono como escudo. Primero me pongo a mí en orden. Después, si Dios y la CFE lo permiten, ya veremos."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Llega un mensaje de Rosy: una foto de un escenario vacío, con la leyenda «Te dejé un lugar en la primera fila, por si algún día te animas». Sin reproche. Sin cuenta pendiente."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(sonríe, apaga la pantalla) Algún día. No hoy. Hoy toca cocinar un huevo sin quemarlo."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "(por mensaje) Carmelo, felicidades por su desempeño del trimestre. No lo tomé en serio al principio, pero hoy tengo que admitirlo: usted es un empleado respetable. Ya no se llame Gerardo."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Ya no. Soy solo Carmelo. Y por primera vez, con eso me alcanza."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "El ventilador deja de toser por un segundo. Afuera, el afilador pasa con su flauta. Nadie te espera en casa, pero tampoco nadie te engaña. Es un final tranquilo. Es un final que se puede habitar."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "FIN"
+    },
+    "d12_fin_bad": {
+      "ilustracion": "casa",
+      "lineas": [
+        {
+          "hablante": "NARRADOR",
+          "texto": "Tres semanas después. Un cuarto de azotea en Iztapalapa, sin traje y sin tarjeta. El tinaco gotea con el ritmo exacto de una deuda que no se paga. Tu mejor corbata ahora es un trapo para secar platos."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(al aire) Dijeron que mentir era como bailar: si no te caes, nadie nota que no sabes. Pues me caí. Y todos lo notaron. Hasta el señor de los tamales."
+        },
+        {
+          "hablante": "BETO",
+          "texto": "(por teléfono, cansado) Güey, ya no sé qué decirte. Los de Baltazar vinieron a la fonda donde trabajo preguntando por ti. Les dije que te fuiste a Cancún. No me creyeron. Nadie va a Cancún con ese cuerpo."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "Gracias por cubrirme, hermano. Eres el único que sigue sin cobrarme la vergüenza."
+        },
+        {
+          "hablante": "BARRERA",
+          "texto": "(mensaje formal) Estimado Carmelo: lamento comunicarle que, tras las inconsistencias detectadas, su contrato queda terminado. Le deseo suerte. Atentamente, la empresa que alguna vez creyó en usted."
+        },
+        {
+          "hablante": "DALIA",
+          "texto": "(mensaje) Me contaron. No me burlo, que es tu funeral y los funerales merecen respeto. Pero si quieres, te cuento chistes negros por teléfono. Cuesta menos que un psicólogo."
+        },
+        {
+          "hablante": "LILA",
+          "texto": "(un sticker sin texto, enviado a las 3 a.m.; después, nada)"
+        },
+        {
+          "hablante": "VALERIA",
+          "texto": "(correo) Le informo que cancelé nuestras citas pendientes. No es castigo, es gestión de riesgos. Cuídese."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(se sienta en la cama, que cruje) Qué ironía. El hombre más elegante del call center, sentado en un colchón sin sábanas, escuchando el tinaco. Si Chaplin me viera, se tomaba una foto."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Llueve sobre la azotea. Alguien en el patio pone una canción de Rosy en la bocina del radio, sin saber que el hombre del tercer piso la conoce de memoria."
+        },
+        {
+          "hablante": "CARMELO",
+          "texto": "(en voz baja) Nunca es tarde para empezar de nuevo. Solo es más caro. Y más húmedo."
+        },
+        {
+          "hablante": "NARRADOR",
+          "texto": "Fin de la tragicomedia, versión amarga. Pero la azotea tiene algo bueno: desde ahí, el cielo de la ciudad se ve completo. Y mañana, quizá, se vea distinto."
+        }
+      ],
+      "opciones": [],
+      "siguiente": "FIN"
+    }
+  }
+}

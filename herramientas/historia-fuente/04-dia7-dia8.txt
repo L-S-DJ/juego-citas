@@ -1,0 +1,163 @@
+// DÍA 7 (lunes 8 oct): ropa a crédito. DÍA 8 (martes 9): Valeria en Polanco.
+
+# d7_ropa_tienda | mercado
+- Lunes 8 de octubre. A la salida del trabajo, Carmelo se mete a la zona de tiendas de ropa del Centro: una calle estrecha de locales con maniquíes sin cabeza, lonas de colores y vendedores que gritan "¡pásele, jefe, para el outfit del mes!". Hay trajes colgados de ganchos de alambre, sacos de pana, camisas de lino, tenis de moda que se parecen mucho a otros tenis de moda y cardigans de lana de todos los colores.
+- Un vendedor flaco, con un chaleco lleno de alfileres, lo detecta desde lejos como un tiburón detecta una gota de sangre.
+VENDEDOR: ¡Joven, joven! ¡Le tengo lo suyo! Usted es de los que saben. Se le nota en el pañuelo. Mire, mire: tengo el saco azul marino, corte italiano, tela que respira, con descuento de cuarenta por ciento nada más hoy.
+CARMELO: ¿Cuánto cuesta?
+VENDEDOR: Mil ochocientos, pero para usted, mil quinientos.
+CARMELO: Si el descuento es de cuarenta por ciento, entonces el precio original sería...
+VENDEDOR: ...un poquito más. Un poquito. ¿Pa' qué se pone usted a hacer cuentas, jefe? Eso es de contadores y de gente triste.
+CARMELO: Estudié contaduría.
+VENDEDOR: Pues ya ve. Triste.
+- En la parte de atrás del local, una chica adolescente atiende la caja con audífonos y cara de aburrimiento. Un letrero a mano dice: "Aceptamos tarjeta. Cobramos 5% de comisión. No nos pregunte por qué".
+- Carmelo se queda quieto. Su cabeza tiene tres voces. Una es la de Cami: "Baja el traje". Otra es la de Dalia: "Ponle algo atrevido". La tercera es la de Lila: "Colores suaves, nada ostentoso". Y una cuarta, la suya, la de siempre, que dice: "Cómpralo todo y ya veremos".
+- Mira alrededor. Tres opciones le guiñan el ojo desde tres perchas distintas.
+> Comprar un cárdigan pastel, un moño discreto y un pin de gatito. (Suave, tierno. Mil pesos con la tarjeta.) | d7_ropa_pastel | dinero=-200 energia=-3 lila=5 dalia=-1
+> Comprar calcetines locos, un saco con tenis y un pin atrevido. (Rompe tu propio traje.) | d7_ropa_atrevido | dinero=-250 energia=-3 dalia=6 lila=-1
+> Comprar un traje impecable con mancuernillas y un sombrero de fieltro. (Todo el dandy que alcance la tarjeta.) | d7_ropa_clasico | dinero=-700 energia=-5 rosy=5 valeria=5 cami=-3
+
+# d7_ropa_pastel | mercado
+- La chica de la caja se quita un audífono y examina el cárdigan con ojo clínico: lana color lavanda, botones de nácar falso, un detalle bordado en el puño. Hace un gesto de aprobación mínimo, como quien no se atreve a aprobar nada en voz alta.
+CHICA: Se va a ver bien. Parece de esos que se usan para leer un domingo con un gato.
+CARMELO: Eso es exactamente lo que busco.
+CHICA: Son novecientos ochenta. ¿Tarjeta o efectivo?
+CARMELO: Tarjeta.
+CHICA: Cinco por ciento de comisión. Son mil veintinueve pesos.
+- Carmelo hace la cuenta: la tarjeta Zafiro Oro ya carga dos mil quinientos de la renta, más esto. El límite es de doce mil, y por ahora le sobra. "Por ahora" es una de las expresiones más peligrosas del idioma.
+- Se prueba el cárdigan frente al espejo roto de la tienda. Es sorprendente: de repente se ve más joven y menos blindado. No parece un cuadro viejo; parece un chico de veintisiete años que quiere caerle bien a alguien.
+- Mete el moño y el pin de gatito en una bolsita de papel. En el reflejo del espejo, detrás de su hombro, el vendedor flaco le susurra al oído:
+VENDEDOR: Con eso va usted a conquistar a media ciudad, jefe.
+CARMELO: Me conformo con una.
+VENDEDOR: Ya ve, es lo que digo. Elegante y modesto. Qué combinación tan escasa.
+> Salir de la tienda con la bolsa. Mañana sigue la vida. | d8_valeria_llamada | dia=1 energia=-2
+
+# d7_ropa_atrevido | mercado
+- La dueña del puesto, una señora con el pelo rojo fuego y las uñas a juego, lo mira de pies a cabeza y le arroja un saco de cuadros grandes, color mostaza, con las solapas anchas.
+DUEÑA: Pruébese este. No se haga el fino, que usted tiene cara de querer romper algo.
+CARMELO: ¿Con calcetines de rombos?
+DUEÑA: Con calcetines de rombos, de cebras o de lo que se le antoje. Y esos tenis blancos de allá. Si va a romper las reglas, que sea con estilo.
+- Carmelo se pone el saco mostaza, los calcetines de rombos, los tenis blancos. Frente al espejo roto no se reconoce. Parece el dibujo de un niño que quiso retratar a un caballero inglés después de una fiesta.
+- Y le encanta.
+DUEÑA: ¿Ve? Ese brillo en los ojos no se compra. Se descubre.
+CARMELO: ¿Cuánto es?
+DUEÑA: Mil doscientos noventa por todo. Pero le regalo el pin de calavera con moño, que combina con la locura.
+- Carmelo sonríe. Piensa en Dalia, en su peluche rosa con cara de felicidad inexplicable, y en lo que diría si lo viera así: "Un cuadro viejo con celular y con calcetines de payaso". Seguro que se moriría de risa.
+- Paga con la tarjeta. La comisión de cinco por ciento se le olvida hasta que está en la calle, y entonces ya es tarde.
+> Salir de la tienda con el saco mostaza puesto. Que se enteren. | d8_valeria_llamada | dia=1 energia=-2
+
+# d7_ropa_clasico | mercado
+- El vendedor flaco lo guía con solemnidad hasta un traje gris carbón, con rayas finísimas, solapa de pico, forro de seda. Lo sostiene en un gancho de madera como si fuera un recién nacido.
+VENDEDOR: Este traje se hizo para un hombre como usted. Un caballero. Un hombre de visión.
+CARMELO: ¿Cuánto es?
+VENDEDOR: Tres mil quinientos.
+CARMELO: Mi sueldo de quince días no llega a eso.
+VENDEDOR: Pero su tarjeta sí. Y las mancuernillas de plata, trescientos. Y el sombrero de fieltro, cuatrocientos. Esto no es un gasto, joven. Esto es una inversión en usted mismo.
+- La palabra inversión le suena a campana. Es la misma que usa para justificar cada zapato nuevo. Beto le diría: "Una inversión es lo que te hace ganar dinero. Esto es una deuda con corbata".
+- Pero el traje, tan hermoso, tan perfecto, le abre un hueco de nostalgia: le recuerda al que cosió su abuelo para el gerente de un banco en mil novecientos setenta. Los trajes bien hechos son promesas con las manos. Este es solo una promesa con la tarjeta.
+- Se lo prueba. Le queda de maravilla. Se ve como el hombre que quiere ser: serio, elegante, seguro. Un hombre que no necesita nada ni a nadie. Un hombre, también, solo.
+- Paga con la tarjeta. La ejecutiva del banco le mandará un mensaje: "Estimado cliente, notamos un cargo inusual".
+> Salir de la tienda con la bolsa del traje bajo el brazo y la espalda muy recta. | d8_valeria_llamada | dia=1 energia=-5
+
+# d8_valeria_llamada | callcenter
+- Martes 9 de octubre, 11:20 a. m. Línea Directa Servicios. Carmelo atiende a un señor que lleva diez minutos explicándole que su router "hace ruido de pájaro" cuando llueve. Está a punto de sugerirle una visita técnica cuando el tablero le marca una llamada con la etiqueta "cliente especial".
+- Es la voz de la semana pasada. La reconocería en cualquier canal.
+VALERIA: Buenos días. ¿Hablo con Carmelo?
+CARMELO: Buenos días. Con él mismo. ¿En qué puedo ayudarle, señora Ibarra?
+VALERIA: Ay, no me diga señora, que me siento de cuarenta. (una pausa breve) Llamo para confirmar que el cargo duplicado desapareció de mi estado de cuenta.
+CARMELO: Qué bueno. ¿Se reflejó sin problemas?
+VALERIA: Sí. Gracias. Y... llamo también por otra cosa. No sé si se puede, no sé si se debe, pero mi agencia está organizando un evento de relaciones con clientes. Quieren una voz para guiar un video de atención al cliente. Y yo pensé: la voz de Carmelo.
+CARMELO: ¿Mi voz?
+VALERIA: Sí. Es buena. Es distinta. Tiene algo... como de bolero y de contador al mismo tiempo. (se ríe nerviosa) No me lo tome a mal, es un cumplido, créame.
+- Beto, desde el cubículo de al lado, se atraganta con su chicle. Le hace señas con las manos: "¿Qué? ¿Qué pasa? ¿Quién es?".
+VALERIA: ¿Podría usted verme hoy? No es una oferta de trabajo, todavía. Es una conversación. Un café. En Polanco. Yo invito.
+- Carmelo mira el reloj. La hora de comer es en veinte minutos. Mira a Barrera, que está discutiendo con un proyector. Mira a Beto, que murmura "no te vayas a vender". Mira su saco. Mira el reloj dorado.
+> "Con gusto, Valeria. Allá estaré." (Aceptas. Tomas la hora de comida.) | d8_valeria_cafe | energia=-3 valeria=4
+> "Le agradezco, pero hoy no puedo. ¿Y si le propongo mañana?" (Evitas faltar.) | d8_valeria_cafe | energia=2 valeria=-2 dinero=0
+> "Dígame dónde, y yo llego con puntualidad británica." (Seguro de ti mismo.) | d8_valeria_cafe | energia=-4 valeria=5
+
+# d8_valeria_cafe | cafe
+- Avenida Presidente Masaryk, Polanco. Escaparates de cristal, vitrinas con bolsas que cuestan más que tres meses de renta, valets con chaleco, perros de raza con suéter y señoras con anteojos oscuros a mitad de otoño. El aire huele a madera cara y café de especialidad.
+- La cafetería es de las que no tienen precios visibles en el menú, porque quien pregunta no pertenece. Hay un sofá de terciopelo, una pared de ladrillo expuesto, lámparas colgantes de filamento y una barra de mármol blanco.
+- Valeria Ibarra lo espera sentada junto a la ventana. Cabello castaño ondulado con luces rubias, raya al centro, blusa negra de terciopelo con tachuelas brillantes. Ojos claros, verde-grisáceos, que miran por encima del hombro, incluso cuando está sentada.
+VALERIA: Puntual. Eso me gusta. La gente impuntual me da alergia.
+CARMELO: Puntual y con zapatos boleados, para que no se diga.
+VALERIA: Siéntate. Ya pedí por ti. Un cortado doble. Aquí lo hacen con una espuma que parece nube.
+- Se sienta. Ella lo mira largo, sin disimulo, como se mira una pieza de joyería dudosa. Carmelo siente que cada centímetro de su saco está siendo auditado.
+VALERIA: Dime una cosa, Carmelo. ¿Qué haces en un call center?
+CARMELO: Trabajo.
+VALERIA: Eso lo sé. Pero tú no eres de ahí. Hablas como alguien que vendió seguros de vida de alto nivel, o que aprendió el oficio con un sastre.
+- El corazón de Carmelo da un brinco. Las dos cosas son casi ciertas.
+CARMELO: ¿Cómo lo sabes?
+VALERIA: Porque yo también soy de ese tipo de personas. Las que hablan mejor de lo que cobran. (le da un sorbo a su café; luego, sin mirarlo) Mi papá es empresario. Eso dicen. Yo te digo que las apariencias son la ley en mi casa. Y que a veces el traje más caro sirve para cubrir las goteras.
+- Es la primera grieta que enseña. Dura medio segundo. Después vuelve a la sonrisa profesional.
+VALERIA: Bueno. Te llamé por lo del video. Necesito una voz para una campaña interna de una empresa de servicios. Pagan cinco mil pesos por tres horas de grabación. No es una fortuna, pero a ti te vendría bien.
+CARMELO: ¿Por qué lo dices?
+VALERIA: Porque tu reloj no es de oro, Carmelo.
+- El silencio cae sobre la mesa como un plato roto. Carmelo se mira la muñeca. Valeria sonríe apenas, sin crueldad, pero con la certeza de quien ha visto el truco mil veces.
+VALERIA: No me ofendo. A mí también me han vendido relojes baratos con precio caro. Es el pecado de los que sabemos verle el tono a la gente. Te lo digo con respeto.
+> "Es un reloj de tianguis. Me lo regaló mi papá, que es sastre." (La verdad.) | d8_valeria_verdad | valeria=7 energia=-5
+> "Es un reloj heredado. De mi familia." (Una verdad a medias.) | d8_valeria_medias | valeria=1 energia=-3
+> "Claro que es de oro. Fue un regalo de un cliente muy agradecido." (La mentira.) | d8_valeria_mentira | valeria=-6 energia=-2
+
+# d8_valeria_verdad | cafe | d8_valeria_cuenta
+- Valeria suelta el café. Por un instante, la cara de ejecutiva se le cae como una máscara de papel. Debajo hay una chica de veintisiete años que se ríe de verdad.
+VALERIA: ¿Tu papá es sastre? ¿De verdad?
+CARMELO: En el Centro. La Sastrería Montes, en República de Uruguay. La fundó mi abuelo en mil novecientos cincuenta y ocho.
+VALERIA: Qué increíble. Yo nunca he tenido un traje hecho a la medida. Todo es de tienda, todo es prestado. Mi papá dice que "lo hecho a mano se nota", pero nunca lo paga.
+CARMELO: Un traje a la medida es una promesa. Eso me dijo mi papá cuando era niño.
+VALERIA: (sin burla, casi en un susurro) Qué hermoso. Y qué triste que lo digas con tu reloj falso puesto.
+CARMELO: Lo sé.
+VALERIA: No, escúchame. No lo digo para lastimarte. (extiende la mano y le toca la muñeca) Lo digo porque estoy cansada de gente que me dice solo lo que me quiere vender. Tú acabas de decirme lo que no me convenía oír. Y fue lo más amable de la tarde.
+- Hay un rubor extraño en sus mejillas. Pero la ejecutiva regresa a su sitio y levanta una ceja.
+VALERIA: El trabajo de voz es tuyo, si lo quieres. No por lástima. Por oficio. Pero te advierto: en mi agencia hay un código de vestimenta.
+CARMELO: ¿Cuál?
+VALERIA: Que no se note cuánto cuesta lo que traes puesto.
+- Se ríen los dos. Es una complicidad fresca, inmediata, peligrosa.
+
+# d8_valeria_medias | cafe | d8_valeria_cuenta
+VALERIA: ¿Heredado de tu familia? Qué interesante. ¿Y tu familia a qué se dedicaba?
+CARMELO: Comerciantes. Negocios pequeños.
+VALERIA: Ah. (levanta una ceja, afilada) Qué conveniente la palabra "comerciantes". Cubre muchas cosas.
+CARMELO: No es una palabra, es una descripción.
+VALERIA: Claro. Todo es una descripción hasta que dejan de pagarte. (le sonríe) No te estoy atacando. Te estoy diciendo que respeto a la gente que sabe dónde no hacer preguntas.
+- Mueve la cucharita en el café con un gesto elegante. Carmelo sospecha que ella sabe más de lo que dice, y que lo está dejando ir con una cuerda larga. Una cuerda que puede ser un regalo o una soga.
+VALERIA: Te propongo algo. Grabamos el video. Cinco mil pesos. No te los doy por lástima ni por halago. Los das por trabajo. Y a cambio, no me mientes más. ¿Trato?
+CARMELO: Trato.
+- No le dice que acaba de mentirle otra vez al aceptar. Una verdad a medias es una mentira que se hace pasar por abogado.
+
+# d8_valeria_mentira | cafe | d8_valeria_fin
+- Valeria lo mira durante tres segundos exactos. Tres segundos que a Carmelo le parecen un expediente judicial.
+VALERIA: Qué generoso, tu cliente.
+CARMELO: Es gente que sabe agradecer.
+VALERIA: Claro. Aquí en Polanco, los clientes agradecidos regalan relojes de oro. Por eso hay tantos dueños de relojes de oro en la fila del banco, pidiendo prórroga.
+- Carmelo siente cómo se le seca la lengua. Valeria deja la taza en el plato con un tintineo suave.
+VALERIA: No te creo, Carmelo. Pero no me molesta. Es parte del juego. Yo también miento todos los días, y soy muy buena. Lo que no me gusta es que mientas mal.
+CARMELO: No estoy mintiendo.
+VALERIA: Entonces dime cuánto pesa. El reloj.
+- Carmelo abre la boca. No sabe. Nadie sabe cuánto pesa un reloj de oro hasta que se carga uno de verdad.
+VALERIA: (recoge su bolso, se levanta, deja un billete en la mesa) Te llamo para lo del video. Pero solo porque necesito la voz. A ti, de momento, te dejo aquí.
+- Se va con paso firme, sin mirar atrás. Carmelo se queda con un cortado doble que no pidió y una cuenta que no alcanza a entender. El mesero, discreto y compasivo, le deja la nota de pago sobre la mesa: ciento ochenta pesos por dos cafés.
+- Se levanta, se arregla el pañuelo y se pregunta, en una voz que ya no es de terciopelo, cuántos relojes falsos puede cargar un hombre antes de que se le doble el brazo.
+
+# d8_valeria_cuenta | cafe
+- La cuenta llega con un portacuentas de piel y una galleta de mantequilla. Ciento ochenta pesos por dos cafés. En la tarjeta, la comisión de siempre. En el aire, la pregunta que nadie dice: ¿quién paga?
+VALERIA: Yo invité. (extiende una tarjeta platinada, de las que parecen espejo) Pero no quiero que lo pienses como un favor. Es un contrato. Un café por un video.
+CARMELO: Me gustaría pagar, aunque sea la mitad.
+VALERIA: ¿Con qué? ¿Con la Zafiro Oro?
+- Carmelo se queda helado. ¿Cómo sabe de la Zafiro? Después comprende: la tarjeta asoma por la billetera abierta, con su color dorado y el logo grabado. Valeria sonríe, esta vez con algo parecido a la ternura.
+VALERIA: Aprendí a reconocer las tarjetas de los que pagan intereses antes de aprender a leer. Mi mamá decía que la Zafiro es el collar de los que no tienen perlas.
+CARMELO: Qué refrán tan cruel.
+VALERIA: Es que mi mamá era cruel con cariño. (se levanta, le tiende la mano) Te escribo para lo de la grabación. Hasta pronto, Carmelo.
+- Carmelo le estrecha la mano. Siente un anillo frío, de plata, y una piel suave que tiembla apenas. Después la ve salir, con su paso firme de tacones sobre el mármol, como una reina que no quiere ser reina.
+> Pagar tu parte con la tarjeta, aunque ella ya haya pagado. (Por orgullo.) | d8_valeria_fin | dinero=-90 energia=-3 valeria=3
+> Dejarla pagar. Agradecerle con sinceridad y no tocar la tarjeta. | d8_valeria_fin | energia=2 valeria=2
+> Pedir un último cortado y quedarte a pensar, aunque cueste. | d8_valeria_fin | dinero=-60 energia=-2
+
+# d8_valeria_fin | transporte
+- De regreso en el Metro, a las ocho de la noche, Carmelo se sienta junto a la ventana. Su reflejo flota en el vidrio: un hombre con saco, pañuelo y ojeras, mirándose con cara de desconocido.
+- Un mensaje de Beto: "¿Cómo te fue en Polanco? ¿Te dieron galleta? Dime que te dieron galleta, es lo único bueno de esos lugares".
+- Otro mensaje, esta vez de un número que no conoce: "Dandy. Soy Rosy. El mariachi de Garibaldi quedó libre mañana en la noche. Vente a cantarme un bolero, que dicen que cantas más feo que yo. Te espero".
+- Carmelo se queda mirando el mensaje. No sabe quién le dio su número. No sabe si es una invitación o una trampa. Lo único que sabe es que la ciudad es muy grande, que su corazón es muy pequeño y que su tarjeta de crédito, por ahora, todavía tiene espacio para otro error.
+> Contestar "Allá nos vemos." y bajarte en Chabacano a seguir la noche. | d9_garibaldi_llegada | dia=1 energia=-3 rosy=3
+> Contestar que no puedes y mejor irte a dormir. | d9_garibaldi_llegada | dia=1 energia=15

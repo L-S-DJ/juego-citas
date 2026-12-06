@@ -1,0 +1,11 @@
+# Ejecutables y exportaciones pesadas (se distribuyen como Release, no en el repo)
+build/
+
+# Caché y archivos generados por Godot
+.godot/
+game/.godot/
+
+# Configuración local y herramientas de la máquina
+.claude/settings.local.json
+.ccgui/
+*.import.bak

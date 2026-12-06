@@ -1,0 +1,137 @@
+// DÍA 5 (sábado 6 oct): Dalia en el Chopo. DÍA 6 (domingo 7): Lila en Coyoacán. DÍA 7 (lunes 8): ropa.
+
+# d5_dalia_chopo | mercado
+- Sábado 6 de octubre. El Tianguis del Chopo late como un animal enorme y bien vestido de negro. Playeras de bandas, discos de vinilo, botas con estoperoles, peluches de vinil con cuernos, cinturones, alebrijes punk, un puesto que vende solo calcetines con calaveras. Suena un rock en español desde un altavoz al fondo, y alguien frita algo que huele a gloria.
+- Carmelo camina por el pasillo central con saco, pañuelo y zapatos bicolor. Parece un cuadro viejo que se escapó del museo. Lo miran, lo señalan, un chavo con mohicano le grita "¡Buen outfit, jefe!" con un tono entre burla y respeto.
+- Encuentra el puesto que buscaba por un detalle: un peluche rosa de dos metros colgando de un poste, con cara sonriente, ojos negros y un arcoíris bajo el mentón. Debajo, un letrero a mano: "TINTA Y JUGUETES · Dalia Q.".
+- Detrás del mostrador hay una mujer de pelo negro largo y liso con fleco recto, ojos azul claro y sombra rosa. Los brazos y los hombros llenos de tatuajes: alas, ojos, flores oscuras. Está ocupada riñéndole a un muñeco de vinil con la cara hundida.
+DALIA: A ver, bebé, ya te dije que te portes bien. Si no te portas bien, no te llevan a casa. Quedas aquí de adorno el resto de tu vida, como yo.
+CARMELO: Disculpe, ¿es usted Dalia?
+DALIA: (voltea con una sonrisa enorme, de las que muestran dientes) ¡Ay, pero qué es esto! ¿Un cuadro viejo con celular? ¿Te escapaste de la Alameda?
+CARMELO: Más bien de Insurgentes. Un amigo me habló de su trabajo. Beto Cuevas.
+DALIA: ¿El Beto del micrófono abierto? ¡Ese güey! Es el único que se ríe de mis chistes antes de que termine de contarlos. ¿Y tú eres el Dandy que le debe quinientos pesos?
+CARMELO: ...Sí. Veo que la fama me precede.
+DALIA: Ay, no te apures, me lo dijo con cariño. Dijo "es un buen tipo con muy mal presupuesto". Me cayó bien la descripción. Pásale, no muerdo. Bueno, con tinta sí, pero con ganas, no.
+- Carmelo se acerca al mostrador. Hay peluches diminutos con cara de angustia, llaveros con calaveras de colores, figuras de vinil con un ojo grande y otro minúsculo. Todas con una sonrisa dibujada, y todas con algo triste detrás de la sonrisa.
+CARMELO: ¿Y esto lo hace usted?
+DALIA: Yo. Y no me hables de "usted", por favor, que me siento de cien años. Me los invento de noche, cuando no puedo dormir. Todos sonríen porque yo no puedo. ¿Qué tal mi filosofía de mercado?
+CARMELO: Muy... poética.
+DALIA: Poética y mala para los negocios. Pero oye, ¿quieres un consejo gratis? Esa corbata está pidiendo auxilio.
+- Carmelo se toca la corbata, que de repente le da vergüenza. Dalia se ríe, pero con algo de ternura.
+> "Qué ojo. La compré a plazos, y ahora se burla de mí." (Franco.) | d5_dalia_tacos | energia=-5 dalia=5
+> "Es un clásico. Nunca pasa de moda." (Defensivo.) | d5_dalia_tacos | energia=-5 dalia=-2
+> "Mejor dime tú qué le pondrías para que pida menos auxilio." (Curioso.) | d5_dalia_tacos | energia=-5 dalia=3
+
+# d5_dalia_tacos | mercado
+- A las dos de la tarde, Dalia cierra el puesto con una lona y un candado en forma de calavera. Insiste en llevarlo a unos tacos de suadero a una cuadra del tianguis. El señor del puesto tiene la parrilla humeante, el cuchillo ancho y la mirada de quien ha visto de todo.
+DALIA: Dos de suadero con todo, uno de tripa, y un refresco de toronja. Para mi amigo, lo mismo. Pero a él con cebollita desvenada, que es muy fino.
+CARMELO: Yo puedo pagar los míos.
+DALIA: Yo no dije que no pudieras. Dije que te invito. Hay una diferencia, aunque en este país nunca nadie la entiende.
+- Comen de pie, en la banqueta, con servilletas que se deshacen. Dalia se limpia la salsa con el dorso de la mano y se ríe de su propia torpeza.
+DALIA: Te voy a contar una cosa. Mi mamá se murió hace dos años. Me dejó el taller de tatuajes en la colonia Doctores y unas deudas que le deben a medio barrio. Cuando uno no sabe cómo cargar la tristeza, la convierte en chistes. Es mi ingeniería financiera.
+CARMELO: Lo siento mucho.
+DALIA: No lo sientas. Es lo mejor que me pudo pasar. (silencio) Bueno, no. Es lo peor. Pero aquí estoy, vendiendo muñequitos felices. Esa es mi venganza.
+- Carmelo la mira. Hay una verdad en esa mujer que no se disimula, que no necesita saco ni pañuelo, y le resulta casi insoportable de tan limpia.
+DALIA: Y tú, Dandy, ¿a qué te dedicas? Porque ese saco no es de oficinista de call center. Ese saco es de alguien que tiene un secreto o una herencia.
+- Las dos cosas se le agolpan en la lengua. Una herencia de sastres, un secreto de teléfonos.
+> "Soy consultor. Trabajo con clientes de... atención y calidad." (La mentira elegante.) | d5_dalia_mentira | dalia=-3 energia=-3
+> "Trabajo en un call center. Hablo con gente enojada todo el día." (La verdad pelada.) | d5_dalia_verdad | dalia=6 energia=-3
+> "Es una larga historia. Te la cuento si me invitas a otro taco." (Evasiva con gracia.) | d5_dalia_evasiva | dalia=1 energia=-3
+
+# d5_dalia_mentira | mercado
+DALIA: ¿Consultor? ¿De qué, de qué?
+CARMELO: De procesos. Mejoras operativas. Reducción de tiempos.
+DALIA: Suena como a "reparto pizzas pero con corbata". (le da una mordida al taco, lo mira con los ojos entrecerrados) Mmm. No sé. Sueles hablar con un acento de... actor de comercial.
+CARMELO: ¿Disculpa?
+DALIA: No pasa nada. Es que tengo un radar. Cuando alguien me dice algo con mucha gracia y poca carne, es que se está cuidando de mí. Y a mí me gusta la gente que no se cuida de mí. (sonríe, pero la sonrisa no le llega a los ojos) Pero bueno, ya me contarás cuando quieras.
+- Termina el taco, tira la servilleta y le da un golpecito en el hombro. Carmelo siente que ganó la mano y perdió la partida. Es una de esas victorias que pesan más que las derrotas.
+- Dalia le escribe su número en la mano con una pluma negra, y se va hacia un puesto de discos, tarareando.
+DALIA: ¡Búscame cuando se te caiga la máscara, Dandy!
+- Carmelo se queda mirando su mano. Las cifras se le corren con el sudor. Tendrá que copiarlas antes de que desaparezcan, como todo lo que no es verdad.
+> Volver a casa a copiar el número y a pensar. | d6_lila_jardin | dia=1 energia=-4
+
+# d5_dalia_verdad | mercado
+DALIA: (deja de masticar, lo mira con los ojos muy abiertos y después estalla en una carcajada limpia) ¡Un call center! ¡Un Dandy en un call center! ¡Es lo mejor que he oído en toda la semana!
+CARMELO: No es tan gracioso...
+DALIA: Sí lo es. Es un chiste perfecto: el hombre más elegante de la ciudad, atendiendo quejas de internet. ¿Y qué haces, les dices "disculpe usted" con voz de terciopelo?
+CARMELO: Más o menos.
+DALIA: ¡Haz la voz! ¡Haz la voz!
+CARMELO: (clasificando mentalmente cuánta dignidad le queda, la baja un tono) Línea Directa Servicios, le atiende Carmelo. ¿En qué puedo servirle?
+DALIA: (suelta un grito de alegría y casi tira el refresco) ¡Ay no! ¡Qué voz! ¡Con esa voz me podrías vender mi propio taller de vuelta!
+- Se limpia las lágrimas de risa con las dos manos, y después lo mira con una ternura inesperada.
+DALIA: Gracias por decírmelo, en serio. Casi nadie lo dice. Te pone de un lado donde hay menos pose y más verdad. Me gustas más así: un dandy con callos en las manos de tanto teclear.
+- Le escribe su número en una servilleta y se la mete en el bolsillo del saco, junto al pañuelo.
+DALIA: Llámame. Y si algún día te corren, te presto una silla en el taller. Mi mamá decía que a los tipos que se visten bien siempre hay que quitarles un botón para que se acuerden de que son humanos.
+- Carmelo siente, por primera vez en meses, que la camisa le queda mejor. Y no porque haya cambiado de camisa.
+> Volver a casa con el número en el bolsillo. | d6_lila_jardin | dia=1 energia=-2
+
+# d5_dalia_evasiva | mercado
+DALIA: ¿Una larga historia? Mira, estoy tranquila, tengo todo el día. Y la lengua larga.
+CARMELO: Digamos que es un trabajo con teléfonos y gente que se enoja por cosas que no entiende.
+DALIA: Ah, ya. Soporte técnico. O ventas. O cobranza. Ay no, ¿eres de cobranza? ¡Dime que no eres de cobranza!
+CARMELO: No, no, para nada. Atención a clientes.
+DALIA: Ah, bueno. Qué susto. Con los de cobranza no se puede ni tomar un café. (le da un codazo suave) Me gusta que no me lo digas del todo. Queda el misterio. Pero ojo: el misterio vence rápido, y luego sale lo de siempre. Mejor confiesa pronto.
+- Le da la mano a manera de despedida, firme, sin romanticismo, pero con ganas de repetirlo. Carmelo no sabe si acaba de ganar tiempo o de comprarlo a crédito. Sospecha que es lo segundo.
+- Dalia se va con una bolsa de peluches bajo el brazo, tarareando una canción de un grupo que Carmelo reconocería si no estuviera tan nervioso.
+> Volver a casa. Mañana será otro día, y mañana es domingo. | d6_lila_jardin | dia=1 energia=-3
+
+# d6_lila_jardin | parque
+- Domingo 7 de octubre. Coyoacán a las once de la mañana: el Jardín Centenario lleno de familias, globeros, un organillero con su mono de peluche, parejas de enamorados y una fila larguísima frente al puesto de elotes. El sol saca brillo a las bancas de hierro. Huele a masa, a canela y a ciudad que se levantó con calma.
+- Beto le había dicho: "Si quieres conocer a una artista de verdad, ve a Coyoacán los domingos. Hay una chava con lentes redondos que dibuja stickers y no habla con nadie".
+- La encuentra sentada en una banca de piedra, con un cuaderno sobre las rodillas. Cabello a media melena, partido en dos colores: lila a la izquierda y rosa a la derecha, con fleco. Lentes redondos de armazón dorado, ojos verde-grisáceos, una calcomanía de carita sonriente en el puente de la nariz. Dibuja con un plumín fino, con la lengua entre los dientes.
+CARMELO: Disculpa. ¿Eres Lila?
+LILA: (se sobresalta; el plumín se tuerce y deja una raya en el dibujo) Ah... ¿sí? ¿Quién... quién pregunta?
+CARMELO: Perdona, no quería asustarte. Carmelo. Soy amigo de Beto. Me dijo que dibujabas stickers de lo más bonitos.
+LILA: Ah. Beto. (suspira, con alivio) Sí, Beto me compra uno cada semana, "para la colección". No sé qué colección.
+CARMELO: Qué dibujas ahora?
+- Lila duda un momento. Después, muy despacio, gira el cuaderno hacia él. En la página hay un gatito con alas de ángel, sentado sobre un montón de platos sucios. Debajo, en letras redondas: "Mañana lo hago".
+- Carmelo se ríe. No de burla, sino de reconocimiento.
+CARMELO: Es perfecto. Es mi biografía.
+LILA: (con una sonrisa mínima, que casi no se ve) Gracias. Es una cosa que hago cuando me da ansiedad. Dibujo cosas tiernas que dicen cosas feas.
+CARMELO: Tiernas por fuera, feas por dentro. Como yo, pero al revés.
+- Lila lo mira de arriba abajo. Se detiene en el pañuelo, en el reloj, en los zapatos. Hay algo en su mirada de médico que revisa a un paciente sin decir diagnóstico.
+LILA: No te ves feo por dentro. Te ves... cansado. Como si cargaras un saco de cemento con forma de saco.
+- Carmelo no sabe qué contestar. Es la segunda persona en la semana que le dice la verdad sin pedirle permiso.
+> Sentarte a su lado sin decir nada. Dejar que ella decida cuándo hablar. | d6_lila_libreria | energia=-3 lila=6
+> Hacerle un chiste para romper el hielo: "¿Te cobro por psicoanalizarme?" | d6_lila_libreria | energia=-3 lila=1
+> Presumir tu saco: "Es de sastrería, hecho a la medida." | d6_lila_libreria | energia=-3 lila=-4
+
+# d6_lila_libreria | cafe
+- Más tarde, caminan sin rumbo fijo por la calle Francisco Sosa. Casas coloniales con balcones de hierro, bugambilias moradas que se descuelgan por los muros, tiendas de artesanías y una librería con un gato dormido en la vitrina.
+- Lila entra a la librería con la naturalidad de quien llega a casa. El dueño, un señor con chaleco de lana y lentes de fondo de botella, la saluda con un asentimiento sin interrumpir su lectura. Hay libros ilustrados en las mesas, de cuentos que no son para niños aunque lo parezcan.
+LILA: Este lugar es de lo pocos donde no tengo que explicar qué hago aquí.
+CARMELO: ¿Y qué haces aquí?
+LILA: Respirar. (sonríe un poquito) A veces vengo y no compro nada. A veces compro un libro, y mi abuela dice "otro libro, otra renta menos". Pero ella también guarda todos los periódicos de dos mil seis.
+CARMELO: ¿Vives con tu abuela?
+LILA: Con doña Ofelia, en Santa Úrsula. Mi papá se fue cuando yo tenía nueve. Mi mamá... bueno, no importa. Mi abuela me crió con atole y refranes. Hoy me dijo: "Mijita, el que mucho se arregla, poco se conoce". No sé si era para mí o para los vecinos.
+- Carmelo saca el tema que le quema.
+CARMELO: Beto me dijo que dejaste arquitectura.
+LILA: (se pone rígida; se quita los lentes y los limpia con el borde de la sudadera) Sí. En cuarto semestre. Me daban ataques de ansiedad. No podía dibujar un plano sin que me temblaran las manos. Todo tenía que ser perfecto, y yo no era perfecta, y los maestros lo notaban. Un día me quedé congelada frente a un tablero y... nada. Salí corriendo y no regresé.
+CARMELO: Lo siento.
+LILA: No lo sientas. Es mi historia, no mi sentencia. (se pone los lentes) Y ahora dibujo gatitos que dicen "mañana lo hago". Y vendo bastantes, por cierto. Solo que... no pongo mi nombre. Ni mi cara. Me da miedo que me conozcan y se den cuenta de que no soy tan tierna como mis dibujos.
+- Carmelo escucha. Este es el don que le sobra, y que nadie le paga. Mientras Lila habla, él no mira el celular, no piensa en las deudas, no se imagina frases ingeniosas. Solo la escucha, con todo el cuerpo.
+- Cuando ella termina, hay un silencio largo, suave, de esos que no incomodan.
+LILA: Qué raro. Nunca había hablado tanto con alguien que acabo de conocer.
+CARMELO: Quizá es que sí me conoces. Solo que no sabías mi nombre.
+LILA: (sonrojada) Eso sonó a película.
+CARMELO: Fue sin guion. Prometido.
+- Lila saca de su mochila un sticker pequeño: un gatito que lleva un moño y un saco diminuto, con la leyenda "El Dandy sin dinero". Se lo entrega con la mano temblando un poco.
+> Pegar el sticker en tu celular y agradecerle con sinceridad. | d6_lila_cierre | lila=5 energia=-2
+> Comprarle tres stickers más y una libreta de dibujo como regalo. (Gastas, pero le llegas.) | d6_lila_cierre | dinero=-120 lila=8 energia=-2
+> Prometerle que volverás el próximo domingo sin falta. | d6_lila_cierre | lila=4 energia=-2
+
+# d6_lila_cierre | parque
+- Atardece en el Jardín Centenario. El organillero cambia de melodía; las luces de los faroles se encienden una por una. Lila camina con Carmelo hasta la estación de Metrobús más cercana, con las manos escondidas dentro de las mangas de la sudadera.
+LILA: ¿Te puedo preguntar algo? Y si no quieres contestar, no pasa nada.
+CARMELO: Dime.
+LILA: ¿Por qué te vistes así? En serio. No lo digo con mala onda. Es que hay algo en ti que no pega con el saco. Es como un disfraz que se te quedó chico por dentro y grande por fuera.
+- Carmelo sonríe, aunque duele.
+CARMELO: Mi mamá murió cuando yo tenía quince años. El día del entierro me vistió mi tía con un traje de mi papá. Me quedaba grande de hombros. Nadie dijo nada. Y yo entendí que si la ropa te queda grande, la gente igual te respeta. Desde entonces compro trajes que me quedan perfectos.
+- Lila se detiene en seco. Lo mira con los ojos muy abiertos, sin lástima, con una atención que desarma.
+LILA: Gracias por contarme eso. No tenías que hacerlo.
+CARMELO: Lo sé. No sé por qué lo hice.
+LILA: Yo sí. Porque yo no te pedí que me dijeras nada. (sonríe, con las mejillas rojas) Es la regla del gato: si no lo persigues, se sienta en tu regazo.
+- Se despide con un gesto tímido, casi una venia, y se pierde entre la gente. Carmelo se queda en el andén con una calma extraña. Sabe que la calma no paga la renta, pero también sabe que la calma es un lujo que no sale en el estado de cuenta.
+- La noche cae sobre Coyoacán y sobre la carpeta de los pendientes que Carmelo todavía no se atreve a abrir. Mañana es lunes. Y los lunes hay que decidir qué ropa se pone uno para ser alguien.
+- Antes de cerrar la noche, abre el buzón de voz del celular. Un mensaje de Beto, grabado entre risas: "Dandy, me dijeron que fuiste a Coyoacán sin avisarme. Trae chisme, güey, o te cobro doble".
+> Dormir y soñar con un traje que no te queda. | d7_ropa_tienda | dia=1 energia=15

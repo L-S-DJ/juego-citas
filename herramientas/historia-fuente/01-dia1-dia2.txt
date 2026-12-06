@@ -1,0 +1,229 @@
+// DÍA 1 (martes 2 oct 2018) y DÍA 2
+
+# d1_prologo | callcenter | d1_valeria
+- Martes 2 de octubre de 2018, 9:03 a. m. Colonia Nápoles, piso 2 de un edificio sobre Insurgentes Sur. Sesenta cubículos, una pantalla de métricas en rojo y verde, y veintidós pósters motivacionales que dicen cosas como "El cliente siempre tiene la razón, tú siempre tienes la chamba".
+- Carmelo Montes de Oca, veintisiete años, llega con el saco entallado, el pañuelo de bolsillo en su punto y los zapatos bicolor boleados desde las seis de la mañana. El reloj dorado parece oro. No lo es. Nada en su look es lo que parece, y ese es justo el problema.
+BETO: Güey, ¿otra vez zapatos nuevos? Ya van tres pares este año y todavía me pides prestado para el Metro.
+CARMELO: No son nuevos, Beto, están boleados. Hay una diferencia entre estrenar y mantener.
+BETO: Ajá. Y la diferencia entre "mantener" y "me debes quinientos pesos" es que la segunda sí tiene fecha de vencimiento.
+CARMELO: Te los pago en la quincena. Palabra de Dandy.
+BETO: Palabra de Dandy, o sea, nada. Ya me lo sé, mi buen.
+- Beto Cuevas se sienta en el cubículo de al lado. Chamarra de mezclilla con parches de estaciones del Metro, audífonos colgando del cuello, el remolino rebelde de siempre. Lleva tres años y dos meses en "este trabajito temporal, nomás en lo que sale algo".
+BETO: Oye, por cierto, ¿ya viste la pantalla? Estamos en rojo. Otra vez. Barrera va a salir de su pecera a dar su sermón de los martes.
+CARMELO: Qué raro. Un martes. Un sermón.
+BARRERA: ¡A ver, a ver, a ver! ¡Equipo! ¡Los números, señores! ¡La meta no se alcanza sola!
+- El licenciado Rodolfo Barrera Ochoa, jefe de piso, sale de su oficina con el traje gris un poco estrecho y el alfiler de "Reconocimiento a la Excelencia" brillando en la corbata. Golpea el escritorio más cercano con el bolígrafo. Es su tic cuando está nervioso. Hoy está muy nervioso.
+BARRERA: Mi gente, hoy tenemos una oportunidad de mejora. Una oportunidad enorme. Ayer nuestro tiempo promedio por llamada fue de ocho minutos con cuarenta. ¡Ocho cuarenta! Mi abuelita hacía el pozole más rápido.
+BETO: (en voz baja) Y le quedaba mejor que a ti el traje.
+BARRERA: ¿Dijiste algo, Cuevas?
+BETO: Que "qué buena oportunidad", licenciado. Muy motivante.
+BARRERA: Eso. Esa actitud. Ahora, a sus diademas. La gente de allá afuera no se va a atender sola.
+- Carmelo se pone la diadema. Le queda de maravilla, como si fuera corona. Es, y todos lo saben aunque nadie lo diga, el mejor agente de empatía del piso. Tiene voz de terciopelo y un oído para saber qué le duele al cliente antes de que el cliente lo diga.
+- Lo que no sabe es cuánto le va a doler a él esta primera llamada.
+
+# d1_valeria | callcenter
+- Se enciende la luz verde del tablero. Llamada entrante. El sistema marca prioridad alta: cliente molesto.
+CARMELO: Línea Directa Servicios, le atiende Carmelo. ¿En qué puedo servirle?
+VALERIA: ¡Me cobraron dos veces! ¡Dos! ¿Sabe usted lo que cuesta una cena en Polanco?
+- La voz es de mujer, joven, afilada, con ese tono de quien está acostumbrada a que le contesten a la primera. Se oye tráfico y un claxon, y detrás de la furia, algo más: cansancio.
+VALERIA: Mi tarjeta tiene un cargo duplicado de mil ochocientos pesos. Un restaurante donde no tenía por qué pasar dos veces el plástico. Llevo veinte minutos en la fila de espera, escuchando una cumbia de elevador. Quiero soluciones, no música.
+BETO: (susurrando desde el cubículo de al lado) Uy, cliente de las que muerden. Suerte, mi Dandy.
+- Carmelo respira hondo. En el monitor tiene tres opciones de tono, las tres que Barrera recita como un rezo: empatía, protocolo o ingenio. Cada una cuesta algo distinto.
+> (A) Empatía: "Qué horrible, le ofrezco una disculpa sincera. Se lo resuelvo ahorita mismo y se lo regreso hoy." | d1_v_a | energia=-5 valeria=5
+> (B) Protocolo: "Le informo que el trámite de aclaración tarda de cinco a diez días hábiles. ¿Me confirma su número de folio?" | d1_v_b | energia=-2 valeria=-4
+> (C) Ingenio: "Dos cenas en Polanco... ¿al menos una estuvo buena? Si no, le tengo una cena mejor, a mi cargo." | d1_v_c | energia=-4 valeria=2
+
+# d1_v_a | callcenter | d1_barrera
+CARMELO: Señora, ¿me permite decirle algo? Qué fastidio. Uno ya paga la cuenta y encima le cobran de nuevo. A mí me daría coraje también. Déjeme ver su cuenta con calma.
+- Un silencio del otro lado. Teclas. Una respiración que baja de volumen.
+VALERIA: ...Gracias. Nadie me había dicho "qué fastidio". Siempre me dicen "entiendo su frustración", como si lo leyeran de una tarjeta.
+CARMELO: Los que dicen eso lo leen de una tarjeta, créame. ¿Su nombre completo, por favor?
+VALERIA: Valeria Ibarra.
+CARMELO: Valeria, ya encontré el cargo. Sí, se duplicó por un error de la terminal del restaurante. Le hago el ajuste en este momento y se refleja hoy mismo en su estado de cuenta. Le dejo mi nombre y mi extensión por si algo no cuadra.
+VALERIA: ¿Hoy mismo? Mi banco me dijo diez días.
+CARMELO: Su banco no me tiene a mí. Yo sí tengo ganas de que usted tenga un buen día.
+VALERIA: (riendo, a su pesar) Qué cursi, Carmelo. Qué cursi y qué eficiente. ¿Siempre es así?
+CARMELO: Solo cuando la clienta se enoja con elegancia.
+VALERIA: Voy a pedir que me pasen con usted otra vez. Es un halago, no una amenaza.
+- Cuelga. En el tablero, la luz de calidad se pone en verde. Beto levanta el pulgar y le echa porras con la boca sin sonido: "Dan-dy, Dan-dy".
+- Lo que Carmelo no sabe es que Valeria Ibarra, ejecutiva de relaciones públicas, hija de un empresario que oculta su quiebra, acaba de colgar con una sonrisa por primera vez en tres semanas.
+
+# d1_v_b | callcenter | d1_barrera
+CARMELO: Señora, le informo que el trámite de aclaración por cargo duplicado tarda de cinco a diez días hábiles. ¿Me confirma su número de folio?
+VALERIA: ¿Cinco a diez días? ¿Y mientras tanto yo qué hago, pagar de nuevo? ¿Eso es lo que me ofrece?
+CARMELO: Es el procedimiento. Su llamada puede ser monitoreada para fines de calidad.
+VALERIA: Qué amable, qué bien ensayado. ¿Eso le dicen que diga?
+CARMELO: Señora, estoy apegándome al protocolo para garantizarle el seguimiento correcto.
+VALERIA: Mire, joven. Yo trabajo en relaciones públicas y sé cuando alguien está leyendo un guion. Usted lo lee muy bonito, pero sigue siendo un guion. Mi folio es cuarenta y siete, treinta y uno, cero cinco. Y quiero que conste que fui amable.
+CARMELO: Constará, señora. ¿Algo más en lo que pueda servirle?
+VALERIA: Sí. Que la próxima vez me atienda una persona.
+- Cuelga con un clic seco. La pantalla marca la llamada como resuelta. El tiempo promedio queda perfecto. Barrera va a sonreír. Carmelo no.
+BETO: (quitándose un audífono) Eso sonó a persona leyendo el manual del refrigerador, Melo.
+CARMELO: El manual protege la chamba.
+BETO: El manual protege al manual. A ti te protege tu cara de buen tipo, y la acabas de guardar en un cajón.
+- Carmelo no contesta. Por primera vez en tres años, el guion le supo a algo raro: a traje ajeno.
+
+# d1_v_c | callcenter | d1_barrera
+CARMELO: Dos cenas en Polanco. Eso suena a una buena noche seguida de una mala resolución. ¿Al menos una de las dos estuvo buena?
+VALERIA: ¿Perdón?
+CARMELO: Lo digo en serio. Si le cobraron doble, que valga la pena. Si la comida fue mala, entonces el cargo es doblemente injusto y le tramito una disculpa doble.
+VALERIA: (un silencio largo, y luego una risa corta, de sorpresa) Fue un risotto. Estaba bien. Nada para mil ochocientos.
+CARMELO: Entonces vamos a recuperar al menos novecientos de dignidad. Deme su nombre y su folio.
+VALERIA: Valeria Ibarra. Cuarenta y siete, treinta y uno, cero cinco. Y no me haga reír que estoy enojada, eso es hacer trampa.
+CARMELO: No es trampa, es ingenio. Está en el manual, página nunca.
+- Ella ríe otra vez. Carmelo teclea. Ajusta lo que puede ajustar, abre un caso prioritario y le promete una llamada de seguimiento. Se excede un poco con la promesa. Siempre se excede un poquito con las promesas.
+VALERIA: Para que quede claro, Carmelo: no voy a cenar con usted.
+CARMELO: Yo nunca le ofrecí eso, señora. Nomás una cena "mejor". Ahí usted decide dónde se sienta.
+VALERIA: ...Qué descarado. Me gusta. Lo voy a recordar.
+- Cuelga. Beto lo mira con la boca abierta.
+BETO: ¿Le acabas de ofrecer una cena a una clienta? Con tarjeta de crédito de por medio, güey. Eso te cuesta la chamba o te cuesta el corazón. A veces las dos.
+CARMELO: No fue una oferta, fue una figura retórica.
+BETO: Las figuras retóricas de los dandis siempre salen con factura.
+
+# d1_barrera | oficina | d1_azotea
+- Hora de comer. Barrera llama a Carmelo a su oficina, la famosa pecera de vidrio con persianas. En la pared cuelga un diploma de "Líder del Trimestre" de hace once años, y junto al monitor un portarretratos de una niña con trenzas.
+BARRERA: Siéntese, Montes de Oca. Con confianza. ¿Gusta un cafecito? Es de la máquina, pero uno le pone actitud.
+CARMELO: Estoy bien, licenciado, gracias.
+BARRERA: He revisado su desempeño. A ver, a ver, a ver... Calidad, noventa y dos. Satisfacción del cliente, la mejor del piso. Tiempo promedio por llamada, ¡una vergüenza!
+CARMELO: Es que escucho a los clientes, licenciado.
+BARRERA: Y esa es la oportunidad de mejora. Escuchar es bonito en la sala de su casa. Aquí escuchar es gastar minutos. Cada minuto que usted escucha, la empresa paga luz, renta, café y mi sueldo.
+CARMELO: Entendido.
+BARRERA: No me conteste "entendido", Montes de Oca. Esa palabra la usan los que no van a cambiar. Dígame: ¿usted quiere ser un agente de empatía o un agente de resultados?
+- Carmelo calla. Mira la fotografía de la niña. Barrera sigue la mirada y, por un instante breve, su cara de licenciado se afloja: es la cara de un hombre cansado.
+BARRERA: Es mi hija, Mariana. Diez años. Vive en Cuernavaca con su mamá. La veo los domingos que me alcanzan los kilómetros. (carraspea) Pero eso no viene en el reporte. Regreso al tema: necesito que baje a seis minutos o lo pongo en plan de mejora.
+- Le entrega una hoja impresa con tabla de colores y un renglón en rojo. Es el aviso de que, si no baja el tiempo, el siguiente mes habrá horas extra de noche, sin discusión, para "reforzar capacitación".
+BARRERA: ¿Algo que quiera comentar?
+CARMELO: Que le doy seis minutos. Y que es muy bonita su hija, licenciado.
+BARRERA: (con el bolígrafo golpeando el escritorio) Ajá. Eso no le va a sumar puntos. Pero se lo agradezco. Vaya a comer.
+- Carmelo sale con la hoja en la mano. Beto lo espera en el pasillo, listo para chismear. Pero Carmelo no tiene hambre. Tiene un número en la cabeza, y no es ni la meta ni los minutos: son los quinientos que le debe a su amigo, los doce mil de su tarjeta, y las ganas de verse como un hombre que no necesita ninguna de las dos cosas.
+
+# d1_azotea | azotea
+- Narvarte. Una azotea de las de siempre: tinacos, tendederos, antenas y un cuarto de tres por cuatro con puerta de lámina que Carmelo llama "mi penthouse". Son las 9:40 de la noche. Del otro lado de la barda, un vecino pone cumbia a todo volumen.
+- Carmelo se sienta en el borde, con una lata de refresco que ya está tibia. Saca el celular y abre la aplicación del banco. El saldo asoma, tímido: poco más de cuatrocientos pesos de efectivo, y en la cuenta, apenas lo que sobra antes del cargo automático de la renta, que llega el viernes. Cuatro mil quinientos pesos.
+- Marca el número de su papá. Suena cuatro veces.
+DON ANSELMO: ¿Bueno? ¿Carmelo? ¿Pasó algo?
+CARMELO: No, papá. Nomás llamo a saludar.
+DON ANSELMO: ¿Y por qué llamas a saludar si no pasó nada? (se oye una máquina de coser al fondo) Mira, estoy terminando un traje de bautizo. Háblame el domingo.
+CARMELO: ¿Todo bien en la sastrería?
+DON ANSELMO: Todo bien. El negocio está lentito, pero está. Un traje bien hecho es una promesa que se cumple con las manos, hijo. Ya lo sabes.
+CARMELO: Ya lo sé, papá.
+- Cuelga. Nadie dijo "te extraño". En su casa el dolor siempre se tapó con trabajo, y en la calle se tapa con saco. Carmelo se mira las manos. Podrían estar cosiendo. Están sosteniendo un teléfono de plazos.
+- Entonces vibra el celular. Un mensaje de Beto: "Mañana Barrera anda en modo tiburón. Si te aburres, hay un jueguito en la carpeta Reportes. NO LO ABRAS. (Ábrelo)".
+- Se le escapa una sonrisa. Mira el cielo de la ciudad, que nunca es del todo negro, y piensa en una voz de mujer que dijo "lo voy a recordar". Mañana será otro día, y ya es suficiente con sobrevivir a este.
+> Dormir. Mañana hay que llegar temprano. | d2_metro | dia=1 energia=20
+> Quedarse un rato más viendo el celular. | d2_metro | dia=1 energia=5
+
+# d2_metro | transporte | d2_oficina
+- Miércoles 3 de octubre. Metro Insurgentes, 8:20 a. m. La ciudad huele a café recalentado, a loción barata y a lluvia que no acaba de caer. El andén parece un hormiguero con corbata.
+- Carmelo se acomoda entre un señor con un tamal en la mano y una chica que ensaya una exposición en voz baja. Un vendedor ambulante entra con un altavoz del tamaño de una lonchera.
+VENDEDOR: ¡A ver, a ver, damas y caballeros, buenos días! Les traigo el famoso, el único, el original... ¡el cargador de celular que no se descarga! ¡Dos por cincuenta! ¡Si no sirve, me lo reclaman a mi casa, que está en Ecatepec!
+- Carmelo sonríe. Ese vendedor tiene más claridad de propósito que la mitad de su oficina.
+- El tren frena de golpe. Un hombre cae encima de Carmelo y le arruga el saco.
+HOMBRE: ¡Perdón, joven! ¡Es que el Metro agarra las curvas como si fuera Fórmula Uno!
+- Carmelo se alisa la solapa con un suspiro de víctima de la moda. Pero entonces algo se le atora por dentro: el saco, los zapatos y el reloj dorado cuestan más de lo que su sueldo puede sostener. Hace cuentas mentales y sale lo mismo de siempre: mal.
+- Se le acerca un chavo con un cartón: vende chicles y caramelos. Cinco pesos cada uno.
+
+# d2_oficina | callcenter | d2_serpiente
+- 9:15, llegada a Línea Directa Servicios. La pantalla de métricas sigue en rojo. En el cubículo de Carmelo hay una nota pegada con cinta: "Dandy: Barrera te quiere en seis minutos. Literal. Hay un cronómetro. —Beto".
+- En la cocineta, doña Chabela, la señora de la limpieza, ya anda con su carrito de cubetas y su mandil floreado. Siempre llega temprano a escuchar el chisme de la mañana.
+DOÑA CHABELA: Buenos días, joven Carmelo. Qué guapo viene hoy. ¿Va a una boda o a un funeral?
+CARMELO: Voy a trabajar, doña Chabela.
+DOÑA CHABELA: Ah, entonces a un funeral. Ya sabe: aquí el trabajo es un funeral con luz fluorescente.
+CARMELO: Qué ánimo, doña Chabela.
+DOÑA CHABELA: Mi consejo gratis: de vez en cuando, pierda un ratito. Los que nunca pierden tiempo terminan perdiendo todo lo demás.
+- Se aleja arrastrando su carrito. Carmelo no sabe si acaba de recibir un consejo o una profecía.
+- Ya en su lugar, se pone la diadema. Entran llamadas: una señora que no encuentra su recibo, un señor que quiere que le "bajen el internet porque se le llena el cuarto", un joven que pregunta si el servicio incluye "música de relajación". Carmelo atiende con paciencia de santo.
+
+# d2_serpiente | callcenter
+- 11:40. Hueco entre llamadas. La cola se queda en cero durante unos benditos diez minutos. Beto se cuelga la diadema del cuello, le hace señas con las cejas y abre la boca sin sonido: "¡Re-por-tes!"
+- Carmelo abre la carpeta "Reportes". Adentro hay tres archivos aburridos y uno que dice culebrita.exe.
+CARMELO: Beto, esto es una trampa.
+BETO: Es una trampa linda. Mira.
+- Un cuadro negro. Una serpiente de pixeles verdes se mueve por la pantalla. Cada vez que come un cuadrito amarillo, crece. La música es de ocho bits y suena como un pajarito con estrés.
+BETO: ¿Ves? Es la culebrita. Dicen que Barrera tiene el récord de la oficina. Mil doscientos y pico. Desde dos mil siete. Nadie ha podido alcanzarlo.
+CARMELO: ¿Barrera jugando culebrita? Imposible. Ese hombre ni parpadea.
+BETO: Dice la leyenda que sí. Y que mientras juega, grita "¡a ver, a ver, a ver!" en voz baja. Dale, hombre, una ronda. Te sube el ánimo y nadie se entera.
+- Carmelo mira por encima del cubículo. La pecera de Barrera tiene las persianas entreabiertas. Hay una sombra adentro. ¿Está mirando? ¿Está comiendo? ¿Está con el teléfono? No se sabe. Ese es el riesgo.
+- La serpiente espera, titilando, con su ojito de pixel.
+> Jugar una ronda completa. (Ánimo, sí; riesgo, también.) | d2_serp_pillado | energia=3
+> Jugar solo un ratito, con el volumen apagado y el ojo en la pecera. | d2_serp_limpio | energia=2
+> Cerrar la carpeta. Hay que dar el ejemplo. | d2_serp_no | energia=-2
+
+# d2_serp_pillado | callcenter
+- La serpiente crece. Crece. Va por 140. Carmelo se concentra con la lengua entre los dientes. Beto susurra cada giro: "Izquierda, izquierda, no, arriba, ¡AY!".
+- El sonido de unos zapatos de vestir sobre la loseta. Un taconeo seco que Carmelo identificaría con los ojos cerrados, porque hace un año que le quita el sueño.
+BARRERA: ¿Montes de Oca?
+- Carmelo cierra la ventana con un movimiento tan torpe que casi tira la diadema. Pero la serpiente sigue en el reflejo del monitor, verde, pequeña, culpable.
+CARMELO: Licenciado. Estaba... revisando reportes.
+BARRERA: ¿Reportes? ¿Y qué reporte tiene una serpiente?
+CARMELO: Es... un reporte de... biología corporativa.
+- Beto se lleva las manos a la cara. A tres cubículos, Cami, la agente del turno de noche que llegó temprano por un cargador, se atraganta con su café para no soltar la carcajada.
+BARRERA: (tamborileando con el bolígrafo) A ver, a ver, a ver. Mire, Montes de Oca, yo no soy un ogro. Yo también fui joven, yo también jugué... (se detiene, mira para otro lado) ...me han contado. Pero la regla es la regla. Va a quedarse dos horas extra hoy. Hasta las nueve. Para reforzar capacitación.
+CARMELO: ¿Dos horas, licenciado?
+BARRERA: Y le voy a levantar un acta. Si se acumulan tres, hablamos de otro tipo de conversación. ¿Entendido?
+CARMELO: Entendido.
+BARRERA: Esa palabra, ya le dije, no me gusta. Dígame: "Voy a mejorar".
+CARMELO: Voy a mejorar.
+BARRERA: Eso. Muy bien. (se aleja un paso y luego, casi sin querer, se vuelve) Por cierto... ¿cuánto llevaba?
+CARMELO: ¿Cuánto qué, licenciado?
+BARRERA: La serpiente. ¿Cuánto llevaba?
+CARMELO: Ciento cuarenta, más o menos.
+BARRERA: (con un destello extraño en los ojos) No está mal. Para un principiante. Vuelva a su llamada.
+- Se va. Beto hunde la frente en el escritorio.
+BETO: ¿Escuchaste eso? ¿"Para un principiante"? Ese hombre juega. Ese hombre ha jugado. Güey, ya tienes información de inteligencia.
+CARMELO: Y dos horas extra, y un acta, y la cuenta de la tarjeta.
+BETO: Todo en el mismo paquete. Aprovecha, Melo. El que pierde un rato siempre paga con intereses.
+> Aceptar el castigo con dignidad. Se acabó el día. | d2_extra | dinero=40 energia=-12
+> Reclamar el acta con un argumento legal que te inventaste. | d2_extra_reclamo | energia=-6
+
+# d2_extra_reclamo | oficina | d2_extra
+- Carmelo respira, se levanta y toca a la puerta de la pecera. Barrera levanta la vista del monitor, que muestra una gráfica de colores.
+CARMELO: Licenciado, quisiera dejar constancia de que el tiempo muerto entre llamadas no está definido como horario de trabajo efectivo en el reglamento interior. Entonces, estrictamente, yo estaba en un descanso.
+BARRERA: (parpadea) ¿Leyó el reglamento?
+CARMELO: Estudié contaduría seis semestres, licenciado. Leer cláusulas es mi forma de relajarme.
+BARRERA: Qué triste forma. (suspira) Mire, no voy a pelear con un hombre que cita cláusulas con un pañuelo en el saco. Se queda las dos horas, pero le quito el acta. Es la primera y la última vez que negocio.
+CARMELO: Gracias, licenciado.
+BARRERA: No me dé las gracias, dígame de dónde saca ese pañuelo. Está bien... eso. Retírese.
+- Carmelo sale con el acta cancelada y con un descubrimiento que le deja una sonrisa: Barrera mira su pañuelo con envidia contenida. Se puede negociar con un jefe cuando se le trata como persona.
+
+# d2_serp_limpio | callcenter | d2_extra
+- Carmelo apaga el volumen. La serpiente se mueve con la torpeza elegante de un vals en un elevador. Come, crece, gira. Ochenta y cinco. Noventa. Cada tanto, un vistazo rápido a la pecera de Barrera: sombra quieta, quizá de espaldas.
+BETO: (susurro) ¿Cómo vas?
+CARMELO: Ciento diez. Noventa de pura nobleza.
+BETO: Cuidado con la cola.
+- Y justo ahí, en el número ciento trece, la serpiente se muerde la cola. La pantalla parpadea: "GAME OVER". Carmelo se ríe, bajito, de verdad, la primera risa que le sale de adentro en la semana.
+- Cierra la carpeta justo cuando suena la alerta de llamada. Siente el cuerpo más ligero. Un poco de ánimo se puede comprar con diez minutos y cero pesos.
+CARMELO: Gracias por el dato, Beto.
+BETO: De nada. Pero que conste: yo no sabía nada, yo no estaba aquí, yo soy un empleado ejemplar.
+- Desde otro cubículo, Cami levanta una ceja con aire de quien lo vio todo y lo guarda para después.
+
+# d2_serp_no | callcenter | d2_extra
+- Carmelo cierra la carpeta con una sonrisa de monje. Beto lo mira como si hubiera rechazado una torta.
+BETO: Eres de los que sí se ponen el cinturón en el taxi.
+CARMELO: Cinturón, casco y seguro de vida. Por eso sigo vivo.
+BETO: Vivo, pero aburrido.
+- Pasan los diez minutos. Carmelo reorganiza sus notas, contesta correos y arregla el pañuelo. Barrera pasa por detrás y asiente, sin decir nada. El gesto vale más que un bono: es la primera vez que lo ve sin el bolígrafo en la mano.
+- No hay minijuego, pero hay una pequeña moneda de confianza que quizá valga después. Carmelo no sabe cuándo, ni cómo, pero la guarda.
+
+# d2_extra | callcenter | d2_cierre
+- Se hace tarde. El piso se vacía en oleadas. Las luces del lado izquierdo se apagan por zonas, como un barco que se hunde con orden. La pantalla de métricas sigue en rojo, aunque ya nadie la mira.
+- En el cubículo de enfrente, una mujer joven con lentes de pasta negros cuadrados, arete en la nariz y hoodie gris se pone la diadema. Es Cami, del turno de noche. Lleva un collar fino con una cruz y una pulsera roja de hilo. Le echa un vistazo a Carmelo por encima del monitor.
+CAMI: ¿Tú eres el famoso Dandy?
+CARMELO: Depende de quién pregunte.
+CAMI: Camila Rojas. Cami. Noche. Soy la que te vio con la culebrita esta mañana, aunque técnicamente yo nunca estuve aquí.
+CARMELO: Mucho gusto. Yo tampoco existo.
+CAMI: Qué bonito pañuelo. ¿Es para sonarte los mocos o para presumir?
+CARMELO: Para el segundo uso, casi siempre.
+CAMI: (sonríe de lado) Me caes bien. Mañana hay cena de cambio de turno a las seis. Si no estás muerto de pena por tu acta, ven a la cocineta. Hay pan dulce rancio y chismes frescos.
+- Se pone la diadema y empieza a contestar con una voz neutra y perfecta: "Línea Directa Servicios, le atiende Camila". Carmelo se queda mirándola un segundo de más. Después recoge su saco y se va.
+
+# d2_cierre | casa
+- 9:30 p. m. Escaleras de la Narvarte. Tía Lupe, que vive dos pisos más abajo y es la dueña tácita de la vecindad, lo intercepta en el descanso con un recipiente de plástico y la mirada de quien ya sabe todo.
+TÍA LUPE: Carmelito, ven. Te hice caldito. Estás flaco, y la flacura en un hombre solo da tristeza.
+CARMELO: Tía, no hacía falta.
+TÍA LUPE: Hacía falta. Tu papá me habló. Dice que lo llamaste "nomás a saludar". Eso es sospechoso. ¿Pasa algo con el dinero?
+CARMELO: Nada, tía. Todo bajo control.
+TÍA LUPE: Cuando un hombre dice "todo bajo control", es que se le está cayendo el techo. Anda, come. Y recuerda: tu abuelo Carmelo cosía de noche para no deber. Tú no cosas, pero algo tienes que hacer de noche para no deber.
+- Le da un beso en la frente y se mete a su departamento. Carmelo sube con el caldito, las dos horas extra en el cuerpo y el recuerdo de una risa de mujer que dijo "me caes bien".
+> Cenar el caldito y dormir como un bendito. | d3_beto_comida | dia=1 energia=25
+> Cenar y revisar el estado de cuenta de la tarjeta. Mala idea, pero ahí va. | d3_beto_comida | dia=1 energia=10

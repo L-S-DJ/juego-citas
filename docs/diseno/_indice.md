@@ -1,0 +1,23 @@
+---
+tipo: indice
+generado: auto
+carpeta: juego-citas/docs/diseno
+---
+# Índice · diseno
+
+<!-- orden-vault:inicio -->
+## Navegación
+- ⬆️ Padre: [[juego-citas/docs/_indice|juego-citas/docs]]
+- 🏠 Inicio: [[Inicio]]
+
+## Notas
+- [[juego-citas/docs/diseno/00-direccion-de-arte|00-direccion-de-arte.md]] — "Un cuadro viejo con celular" (frase de Dalia): elegancia de sastrería sobre una CDMX real, con rostros…
+- [[juego-citas/docs/diseno/01-identidad-visual|01-identidad-visual.md]] — - Wordmark EL DANDY en mayúsculas con serifa de contraste alto (aire de sastrería y cartel de teatro). -…
+- [[juego-citas/docs/diseno/02-fichas-chicas|02-fichas-chicas.md]] — Convención de vestuario: Base (diario), Cita (según la cita ideal), Evento (escena clave).
+- [[juego-citas/docs/diseno/03-protagonista|03-protagonista.md]] — Alto y delgado (altura de referencia 1.00), hombros angostos que el saco entallado "arregla". Pelo peinado…
+- [[juego-citas/docs/diseno/04-escenarios|04-escenarios.md]] — Cada fondo tiene: tres variantes de luz (Día, Noche neón, Sombra cuando aplique) y tres niveles de…
+- [[juego-citas/docs/diseno/05-ui-ux|05-ui-ux.md]] — 1. El diálogo manda: retrato y texto siempre claros; la UI se aparta. 2. Una decisión a la vez: máximo 4…
+- [[juego-citas/docs/diseno/06-iconografia|06-iconografia.md]] — - Cuadrícula 64 × 64 px (exportar también 32 y 24 px), trazo 3 px, esquinas redondeadas, silueta clara. -…
+- [[juego-citas/docs/diseno/PLAN-IMAGENES-ESCENAS|PLAN-IMAGENES-ESCENAS.md]] — Protagonista: Carmelo. Chicas: Lila, Dalia, Rosy, Valeria, Cami. Secundarios: Beto, Barrera, don Anselmo…
+- [[juego-citas/docs/diseno/README|README.md]] — Fuentes: docs/historia/02, 03, 07 y 08; docs/01-diseno-juego.md; docs/00-referencias-visuales.md.
+<!-- orden-vault:fin -->

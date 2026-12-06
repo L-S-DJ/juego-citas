@@ -1,0 +1,106 @@
+// DÍA 3 (jueves 4 oct): Beto y Cami. DÍA 4 (viernes 5): renta y tarjeta. DÍA 5 (sábado 6): Chopo con Dalia.
+
+# d3_beto_comida | mercado
+- Jueves 4 de octubre. A la hora de la comida, Beto jala a Carmelo por la manga del saco y lo saca a la calle. Dos cuadras después hay un mercado de los de antes, con lonas azules, olor a cilantro y un señor que grita "¡Lleve, lleve, lo bonito y lo barato!".
+BETO: Hoy te invito yo. Bueno, hoy te invito yo y tú me debes sesenta pesos más. Todo suma.
+CARMELO: Qué generoso.
+BETO: Soy un santo con deudor incorporado. Mira, ahí, en la fonda de doña Meche: comida corrida a cuarenta y cinco. Sopa, guisado, arroz, frijoles, agua de jamaica y tortillas a mano. Es el mejor negocio de la Nápoles.
+- Se sientan en una mesa de plástico con mantel de hule a cuadros. Doña Meche, con el pelo recogido en una red, les trae la sopa de fideo sin preguntar. Carmelo mira la cuchara. La cuchara tiembla un poquito porque tiene hambre de verdad.
+BETO: ¿Sabes qué es lo bueno de la comida corrida? Que nadie te pregunta si eres elegante. Te preguntan si quieres más salsa.
+CARMELO: Yo sí soy elegante, Beto.
+BETO: Claro que sí. Eres tan elegante que lo estás comiendo con pañuelo en el saco y cara de funeral. Mira, Melo, te lo digo con cariño: ¿para quién te vistes?
+CARMELO: Para mí.
+BETO: Mentira. Para los otros. Para la clienta de Polanco que no te va a ver nunca. Para tu papá, para tu abuelo muerto, para la banqueta. Tú no te vistes, te disfrazas.
+- Carmelo deja la cuchara. No es un reclamo; es peor: es verdad dicha con la boca llena de arroz. Beto, que siempre hace chistes, no sonríe esta vez.
+BETO: Perdón. Se me pasó la mano. Es que... a veces siento que si no te lo digo yo, no te lo dice nadie.
+CARMELO: No, no. Tienes razón. Creo. No sé. Es complicado.
+BETO: Todo es complicado cuando se come con prisa. Dale, acábate el guisado, que se enfría la tragedia.
+> Pagar tu parte y dejarle propina a doña Meche. | d3_beto_papa | dinero=-80 energia=8 beto=3
+> Pagar solo lo tuyo y prometer lo de los quinientos "pronto". | d3_beto_papa | dinero=-45 energia=6 beto=1
+> Decir que olvidaste la cartera para no pagar. (Qué oso, pero ahorras.) | d3_beto_papa | energia=3 beto=-4
+
+# d3_beto_papa | cafe
+- Después de comer, Beto propone un café en una cafetería de esas con sillones desvencijados y música de piano. Él pide un americano. Carmelo pide un té, porque le recuerda a su mamá.
+- Beto saca el celular y le enseña una foto de un señor con bigote, sentado en un sillón de la sala, con un pie vendado sobre un banquito. Sonríe con toda la cara.
+BETO: Mi jefe, don Reyes. Taxista jubilado a fuerza. Tiene diabetes, y una herida en el pie que no cierra por más pomada que le pongo. Mi mamá le hace mole, él se lo come, y yo me peleo con los dos.
+CARMELO: ¿Y qué dicen los doctores?
+BETO: Que necesita una consulta con un especialista. Que el seguro social tiene cita para dentro de tres meses, y que cada día cuenta. También que las tiras reactivas y la insulina no se pagan solas. (se talla la cara) Es lo normal, güey, no te asustes. Todos tenemos un pie vendado en la familia.
+CARMELO: Beto... ¿y con la deuda que te tengo?
+BETO: (rápido, demasiado rápido) No, tranquilo. Eso es lana ahorradita. Es dinero que sobraba. No te preocupes.
+- Carmelo conoce esa mirada. La ha visto en clientes que dicen "no pasa nada" cuando pasa todo. Pero decide, por cobardía o por cortesía, no preguntar más.
+BETO: Cambiando de tema, ¿ya te dijeron de la cena de cambio de turno? Cami hace unos chilaquiles de microondas que son un crimen contra la humanidad.
+CARMELO: Me invitó.
+BETO: ¿Cami? ¿Te invitó? Uy. Ten cuidado. Cami muerde. Pero con cariño. Y no la pelees: es más lista que los dos y más pobre que los dos, y eso la hace peligrosa.
+- Beto se termina el café y se levanta. En la puerta le dice, sin mirarlo:
+BETO: Oye. Gracias por escucharme. Casi nadie pregunta por el pie de mi papá.
+- Carmelo se queda solo con el té. El reloj dorado le pesa en la muñeca como un ancla de utilería.
+> Ofrecerle a Beto acompañarlo a la consulta del especialista cuando le toque. | d3_cami_cena | beto=5 energia=-3
+> Cambiar de tema. No quieres sentirte peor de lo que ya estás. | d3_cami_cena | beto=-1
+> Pensar en la deuda, pero callar. | d3_cami_cena | beto=0
+
+# d3_cami_cena | callcenter
+- 6:05 p. m. La cocineta de Línea Directa Servicios, el rincón más democrático del edificio. Un microondas con una lucecita verde, una máquina de café que escupe líquido marrón, una mesita con cuatro sillas desiguales. En la pared, un cartel que dice: "Reduce, reutiliza, recicla tu estrés".
+- Cami, con el hoodie gris y los lentes cuadrados, revuelve algo en un recipiente de plástico. Huele a chile.
+CAMI: Mira nomás. El Dandy en persona, con el saco puesto a esta hora. ¿Vienes de un funeral o de una junta de consejo?
+CARMELO: De la comida con Beto. Es una especie de ambas.
+CAMI: Siéntate, que ya se enfrían los chilaquiles del olvido. Los hago en el microondas. Me salen con una textura que no es de este mundo. Algunos dirían "pegajosa". Yo digo "carácter".
+- Se sientan. Cami le sirve un plato desechable. Come con rapidez, sin ceremonia, con los codos sobre la mesa. Hay algo tranquilizador en alguien que no actúa para nadie.
+CAMI: Oye, quería preguntarte algo. ¿Por qué lo del pañuelo? En serio. No es burla. Me da curiosidad.
+CARMELO: Mi abuelo era sastre. Le hacía a cada cliente un pañuelo de la misma tela del traje, para que supiera que estaba cuidado.
+CAMI: Qué bonito. ¿Y tú de quién cuidas?
+CARMELO: ¿Disculpa?
+CAMI: Es que si traes pañuelo para cuidar a alguien, tiene que haber alguien. Por eso pregunto.
+- Carmelo abre la boca para contestar con alguna frase ingeniosa y descubre que no tiene ninguna. Cami lo observa, divertida y sin crueldad.
+CAMI: Perdón. No pensé que fuera pregunta de examen. Es que yo me paso ocho horas hablando con gente que miente por teléfono, y ya detecto cuando alguien no sabe qué contestar.
+CARMELO: Qué talento.
+CAMI: Ni tanto. Es que a mí también me da miedo la respuesta. (se mete una cucharada a la boca) ¿Quieres un consejo? Aquí en el piso hay dos tipos de personas: los que se quejan de Barrera y los que lo entienden. Los segundos duran más.
+CARMELO: ¿Lo entiendes tú?
+CAMI: Lo entiendo lo suficiente para no soltarle el último hilo. Mira: ese hombre vive con miedo de que lo reemplacen por una máquina. Y nosotros vivimos con miedo de que nos reemplacen por él. Es una cadena alimenticia con pósters.
+- Se ríen los dos. Es la primera vez en el día que Carmelo ríe sin cálculo.
+CAMI: Oye, mañana es viernes de quincena. Si quieres, a la salida vamos por un café. O por una cerveza. O por lo que decidas sin tu pañuelo.
+CARMELO: Mañana tengo que pagar la renta.
+CAMI: Pues pagas la renta y luego vemos. Aquí nadie se va a morir por esperar un día.
+> "Me encantaría, Cami. Yo te escribo." (Guardas su número.) | d4_renta | dia=1 energia=-5 cami=6
+> "Mejor otro día. Tengo mucha tela por cortar." | d4_renta | dia=1 energia=-3 cami=1
+> Hacer un chiste del chilaquil y pedir otro plato. | d4_renta | dia=1 energia=2 dinero=-20 cami=3
+
+# d4_renta | banco
+- Viernes 5 de octubre. Sucursal bancaria de la avenida Insurgentes, 1:10 p. m., hora de la quincena. La fila da la vuelta a la columna. Un señor que lleva veinte minutos peleándose con el cajero automático le grita "¡Eres un traidor!" a la máquina. La máquina, con toda su dignidad, no contesta.
+- Carmelo ve su saldo en la pantalla del cajero: la quincena ya cayó, cuatro mil doscientos pesos limpios. La renta de cuatro mil quinientos se carga hoy automáticamente. La cuenta no alcanza para cubrirla y además comer toda la quincena.
+- Una ejecutiva de cuenta con sonrisa de aeromoza lo recibe en su escritorio.
+EJECUTIVA: Buenas tardes, joven. ¿En qué podemos ayudarle?
+CARMELO: Tengo un cargo de renta automático por cuatro mil quinientos y la cuenta solo va a alcanzar para... casi.
+EJECUTIVA: Claro. Mire, tenemos la posibilidad de que cargue el faltante a su tarjeta de crédito Zafiro Oro. Es un avance en efectivo con un interés muy competitivo. (le entrega un folleto con letra chiquita) Solo cobramos el treinta y ocho por ciento anual y una comisión de apertura.
+CARMELO: ¿Treinta y ocho?
+EJECUTIVA: Anual, joven. Es muy poquito. Casi nada. Si lo paga en el mes, no se nota.
+- Carmelo conoce al dedillo la fórmula de interés compuesto, lo aprendió en el sexto semestre. Sabe que "casi nada" y "treinta y ocho por ciento" no caben en la misma frase. Pero también sabe que el viernes se acaba, que la renta no espera y que su saco no se paga solo.
+CARMELO: ¿Y si pago la renta de golpe y me quedo en ceros?
+EJECUTIVA: Pues quedaría con poco efectivo para toda la quincena. Eso es decisión suya. Aquí lo que hacemos es ofrecer soluciones.
+> Pagar la renta completa con tu cuenta y sobrevivir con lo que quede. (Cero crédito, cero comida elegante.) | d4_tarjeta | dinero=-300 energia=-5
+> Cargar parte de la renta a la tarjeta y quedarte con aire para la quincena. (Dos mil quinientos pesos de deuda nueva.) | d4_tarjeta | dinero=2200 energia=-2
+> Preguntarle a la ejecutiva si hay una opción de pagar la renta en dos partes con tu casero. | d4_tarjeta | dinero=-300 energia=-8
+
+# d4_tarjeta | banco
+- Al salir del banco, Carmelo se queda parado frente a una vitrina de relojes a plazos. Son relojes que se parecen a los de verdad como un taco de canasta se parece a un banquete. Ve su propio reflejo en el vidrio: saco, pañuelo, ojeras.
+- Suena el celular. Es un mensaje de un número que no tiene guardado. "Hola, Carmelo. Soy Cami. ¿Sigue en pie lo del café?".
+- Antes de responder, le llega otro mensaje, esta vez del banco: "Le informamos que su tarjeta Zafiro Oro tiene un pago mínimo próximo de $450. Evite recargos pagando a tiempo".
+- Carmelo se queda inmóvil, entre los dos mensajes. En su cabeza se enciende la imagen de una balanza: de un lado, alguien que quizá lo quiere conocer sin disfraz; del otro, un número en rojo. Siempre ha tenido talento para ignorar el segundo.
+- Tía Lupe le manda una foto del caldito de ayer, con el mensaje: "¿Ya pagaste la renta, mijo? No te vayas a quedar sin techo, que el mundo está muy feo". Carmelo contesta con un pulgar levantado, de esos que dicen "estoy bien" y significan "estoy en llamas".
+- Se acomoda el pañuelo. Mañana es sábado. Hay tianguis, hay ciudad, hay oportunidad de ser alguien. Y hay, en una libreta pequeña que lleva en el bolsillo del saco, un nombre anotado la noche anterior: Dalia Quintero. Es la tatuadora de la que Beto habla en voz baja cada vez que ve una foto de arte-juguete.
+> Contestarle a Cami que sí, que van por un café en la tarde. | d5_cami_cafe | dia=1 energia=-4 cami=4
+> Dejar a Cami en visto por ahora y salir mañana al tianguis. | d5_dalia_chopo | dia=1 energia=5
+> Mandarle a Cami "mejor el próximo viernes" y avanzar a mañana. | d5_dalia_chopo | dia=1 energia=5 cami=-1
+
+# d5_cami_cafe | cafe | d5_dalia_chopo
+- Un café cerca de Insurgentes, de esos con mesas de metal y música de baja fidelidad. Cami llega con una mochila llena de cuadernos y una playera de una banda que Carmelo no conoce. Pide un café americano de a litro y dos conchas.
+CAMI: Mira que me trajiste hasta acá. Yo nunca salgo antes de las siete. Pero tú me caíste bien, y esa es una enfermedad que no tiene cura.
+CARMELO: ¿Y qué estudias?
+CAMI: Comunicación, en CU. Cuarto semestre. Me gustaría hacer documentales. De los que dan ganas de cambiar la ciudad aunque sea un poquito.
+CARMELO: Qué bonito.
+CAMI: Es bonito hasta que ves que para pagarlo te desvelas ocho horas diciéndole "usted tiene razón, señor" a un hombre que quiere que le regalen el internet. (se encoge de hombros) Mi mamá limpia oficinas por las noches. Yo contesto teléfonos por las noches. Entre las dos, mantenemos la casa en la Narvarte. Así que no me hables de ropa cara. Me da rabia y envidia al mismo tiempo.
+- Carmelo se mira el saco. Se siente ridículo. Cami lo nota y baja la voz.
+CAMI: No lo digo contra ti. Lo digo contra el mundo. Tú al menos lo usas con gracia.
+CARMELO: ¿Y si te dijera que es lo único que tengo?
+CAMI: Te diría que es mucho menos de lo que crees, y mucho más de lo que sospechas. Un saco no es nada, pero un tipo que sabe que ese saco no es todo... eso sí es raro.
+- Se queda callado. Algo tibio le sube del pecho.
+- Cami se despide con un abrazo rápido, de esos que parecen accidente, y le deja en la mano un papelito: su turno de la semana, con un corazón dibujado con pluma morada.
