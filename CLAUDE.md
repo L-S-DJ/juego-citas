@@ -13,7 +13,7 @@
 - **Compras esporádicas** (regalos) y **ropa/accesorios** que suben la afinidad con una chica u otra según sus gustos.
 - Historia con **múltiples ramas y desenlaces**.
 - **Respaldos (backups)**: el jugador debe poder guardar, cargar y respaldar su partida.
-- **Arte**: hiperrealista con inspiración de anime, fiel a las imágenes de referencia de Leonardo (ver docs/00-referencias-visuales.md).
+- **Arte**: anime semirrealista ilustrado (contorno negro, cel-shading, colores saturados), tomado de la portada `imagenes/IMG-inicio.jpeg` (2026-12-13). Ver docs/diseno/00-direccion-de-arte.md §2.
 
 ## Documentos
 - docs/00-historia.md · biblia narrativa: premisa, personajes, ramas y finales. La desarrolla historia.
@@ -42,7 +42,7 @@
 - Antes de cambiar código, explicar el plan y esperar el OK de Leonardo.
 - Documentos en español. Textos visibles en la tienda y en anuncios: tono formal "usted" por defecto.
 - Referencias a la CDMX: usar nombres reales de lugares públicos; no usar marcas registradas ni personas reales.
-- El arte se redibuja en estilo hiperrealista-anime respetando las imágenes de referencia; no copiar material con derechos.
+- El arte se genera en el estilo de la portada (Nano Banana vía `agy`, `herramientas/arte/`); no copiar material con derechos.
 
 ## Enlaces
 - [[juego-citas/docs/00-historia|Biblia de historia]]

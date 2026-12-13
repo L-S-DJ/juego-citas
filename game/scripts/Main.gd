@@ -74,18 +74,28 @@ func titulo(p: Control, texto: String, y := 90.0, tam := 40) -> void:
 
 func mostrar_menu() -> void:
     var p := nueva_pantalla()
-    var cover := "res://assets/ui/portada.png"
+    var cover := "res://assets/ui/portada.jpg"
     if ResourceLoader.exists(cover):
         var tr := TextureRect.new()
         tr.texture = load(cover)
         tr.set_anchors_preset(Control.PRESET_FULL_RECT)
         tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
         tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
-        tr.modulate = Color(1, 1, 1, 0.55)
         p.add_child(tr)
-    var shade := ColorRect.new()
-    shade.color = Color(0.03, 0.03, 0.06, 0.55)
+    # Degradado oscuro solo a la izquierda (título y botones); los personajes quedan visibles a la derecha.
+    var grad := Gradient.new()
+    grad.set_color(0, Color(0.02, 0.02, 0.05, 0.85))
+    grad.set_color(1, Color(0.02, 0.02, 0.05, 0.0))
+    grad.add_point(0.35, Color(0.02, 0.02, 0.05, 0.6))
+    var gtex := GradientTexture2D.new()
+    gtex.gradient = grad
+    gtex.fill_from = Vector2(0, 0)
+    gtex.fill_to = Vector2(0.62, 0)
+    var shade := TextureRect.new()
+    shade.texture = gtex
     shade.set_anchors_preset(Control.PRESET_FULL_RECT)
+    shade.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+    shade.stretch_mode = TextureRect.STRETCH_SCALE
     p.add_child(shade)
     titulo(p, "EL DANDY", 70, 78)
     var sub := Label.new()
@@ -220,7 +230,7 @@ func _bg_tex(loc: String) -> Texture2D:
 
 func _char_id(speaker: String) -> String:
     var s := speaker.strip_edges().to_lower()
-    var m := {"beto":"beto","carmelo":"carmelo","barrera":"barrera","valeria":"valeria","lila":"lila","dalia":"dalia","rosy":"rosy","cami":"cami"}
+    var m := {"beto":"beto","carmelo":"carmelo","barrera":"barrera","valeria":"valeria","lila":"lila","dalia":"dalia","rosy":"rosy","cami":"cami","chela":"chela","anselmo":"anselmo","don anselmo":"anselmo","lupe":"lupe","tía lupe":"lupe","tia lupe":"lupe"}
     return m.get(s, "")
 
 func _set_char(speaker: String) -> void:

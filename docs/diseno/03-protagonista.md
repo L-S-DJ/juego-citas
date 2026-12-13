@@ -2,6 +2,8 @@
 
 > Coherente con docs/historia/01-protagonista.md y la tabla de ropa de 08. Carmelo Montes de Oca, 27 años.
 
+> **Diseño 2026-12 (manda sobre §1-§4):** según la portada `imagenes/IMG-inicio.jpeg` (en primer plano). **Cabello castaño oscuro, corto y rizado** (ya no peinado hacia atrás); cejas gruesas; ojos cafés cálidos; **barba de candado y bigote** (fijos, ya no opcionales); piel trigueña clara; **camisa blanca con corbata delgada color ciruela**. Se mantienen el reloj dorado de fantasía y el sistema de vestuario por capas. Modelo: `game/assets/personajes/ch_carmelo_neutral.png`.
+
 ## 1. Silueta
 Alto y delgado (altura de referencia 1.00), hombros angostos que el saco entallado "arregla". Pelo peinado hacia atrás con brillo (anime en la banda de luz). **Bigote fino opcional** (se activa con el vestuario). Postura de teatro: barbilla arriba, que se le cae cuando miente.
 
@@ -54,6 +56,8 @@ Reglas: el inventario es un **maniquí** de cuerpo completo con las capas; las c
 | Don Anselmo (padre sastre) | Cinta métrica al cuello, lentes de media luna, tos; luz de taller cálida |
 | Tía Lupe | Chal de colores, bolsa de mandado, sonrisa de casamentera |
 | Licenciado Barrera | Corbata corta, camisa arrugada, pantalla azul en el rostro, métricas en las gafas |
+
+> Modelos 2026-12 de secundarios (mismo estilo de la portada): `ch_beto_neutral.png`, `ch_barrera_neutral.png`, `ch_anselmo_neutral.png`, `ch_lupe_neutral.png` en `game/assets/personajes/`. Doña Ofelia y Chuy quedan pendientes.
 | Beto "El Cuate" | Camiseta de futbol (diseño ficticio), audífonos de diadema, gesto de "yo te dije" |
 | Doña Ofelia (abuela de Lila) | Mandil, rebozo, tazas de café de olla |
 | Chuy (hermano de Rosy) | Adolescente, mochila escolar |

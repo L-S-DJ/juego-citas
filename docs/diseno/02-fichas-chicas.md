@@ -1,6 +1,7 @@
 # 02 · Fichas visuales de las chicas · BORRADOR, NO APROBADO
 
-> Coherente con docs/historia/02-perfiles-chicas.md y 03-chica-castigo.md. Paleta, peinado, accesorios y actitud salen de las imágenes de referencia; **los rostros se rediseñan** (ver 00 §3). Nombres provisionales.
+> Coherente con docs/historia/02-perfiles-chicas.md y 03-chica-castigo.md. Paleta, peinado, accesorios y actitud salen de las imágenes de referencia; **los rostros se rediseñan** (ver 00 §3).
+> **Actualización 2026-12-13:** la referencia principal pasa a ser la portada `imagenes/IMG-inicio.jpeg` (ver [[juego-citas/docs/diseno/00-direccion-de-arte|dirección de arte]] §2). La fila **Diseño 2026-12** de cada ficha manda sobre lo que la contradiga más abajo. Nombres provisionales.
 > Cada ficha: **Fidelidad** (qué se conserva de la imagen) · **Rediseño** (qué cambia y por qué) · Rasgos · Paleta · Vestuario · Expresiones · Cámara/luz · Evolución visual por acto.
 
 Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **Evento** (escena clave).
@@ -12,7 +13,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | Media melena **partida en dos colores, lila a la izquierda y rosa a la derecha**, con fleco; **lentes redondos de armazón dorado**; labios rojo mate; delineado gráfico verde; calcomanía en el puente de la nariz; mejilla apoyada en la mano (pose firma); fondo gris con nubes. |
+| **Diseño 2026-12** | (Portada, abajo a la derecha.) Media melena con fleco **partida lila/rosa**, ojos rosa-magenta, **gargantilla negra**, top negro de tirantes y **chamarra rosa caída de un hombro**. Sonrisa abierta y alegre. **Ya no usa lentes.** |
+| **Fidelidad (anterior)** | Media melena **partida en dos colores, lila a la izquierda y rosa a la derecha**, con fleco; **lentes redondos de armazón dorado**; labios rojo mate; delineado gráfico verde; calcomanía en el puente de la nariz; mejilla apoyada en la mano (pose firma); fondo gris con nubes. |
 | **Rediseño** | Rostro redondo suave con ojos verde-grisáceos, nariz pequeña y pómulos altos propios (no el de la foto). La calcomanía **no** es un personaje de marca: es **"Gatito Nube"**, mascota original (un gato blanco con orejas de nube, 2 puntos por ojos y una mejilla rosa). |
 | **Rasgos** | Piel clara, rubor en mejillas, pecas leves, cejas gruesas naturales, ojos grandes con delineado verde, pestañas marcadas. Estatura media-baja. Mirada que se baja cuando se incomoda. |
 | **Paleta** | Lila #9B7FD1 · Rosa #E083B0 · Menta #6FBF9A · Rojo mate #B83A3A · Nube #B8BDC6 |
@@ -31,7 +33,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | **Cabello negro largo y liso con fleco recto**; ojos **azul claro**; sombra rosa y labios coral; tatuajes en hombros y brazos (alas, motivos oscuros); peluche rosa grande con cara sonriente y arcoíris; fondo degradado naranja a verde; mirada de lado, juguetona. |
+| **Diseño 2026-12** | (Portada, junto al Ángel.) **Cabello negro largo y ondulado** sin fleco recto, ojos **verde agua**, playera rosa y mezclilla, **señal de paz** como pose firma. Sonrisa juguetona. |
+| **Fidelidad (anterior)** | **Cabello negro largo y liso con fleco recto**; ojos **azul claro**; sombra rosa y labios coral; tatuajes en hombros y brazos (alas, motivos oscuros); peluche rosa grande con cara sonriente y arcoíris; fondo degradado naranja a verde; mirada de lado, juguetona. |
 | **Rediseño** | Rostro más anguloso, barbilla marcada, nariz recta fina, cejas gruesas; piel clara. Los tatuajes son **diseños propios** (mariposa de polilla, calavera de azúcar, listón). El peluche es **"Sonrisón"**, personaje original: un cerdito-nube rosa con ojos negros en forma de medias lunas y un arcoíris sobre la cabeza (el personaje que dibujaba con su mamá). |
 | **Rasgos** | Sonrisa amplia, reír con la cabeza hacia atrás, cejas expresivas, aretes grandes. Manos de tatuadora (uñas cortas, un poco de tinta en los dedos). |
 | **Paleta** | Negro tinta #15131A · Naranja #F28A3B · Verde neón #1FD8A0 · Rosa chicle #F29BB8 · Coral #F37A6A |
@@ -50,7 +53,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | **Cabello castaño oscuro larguísimo y lacio con raya al centro**; ojos oscuros; **labios rojos**; sonrisa pícara; uñas rosa chicle; **rosa tatuada** en el pecho y detalles en cuello y brazos; prenda en **rosa palo con cordones**; fondo partido en azul marino y amarillo intenso. |
+| **Diseño 2026-12** | (Portada, arriba a la derecha.) **Cabello negro larguísimo y lacio con raya al centro**, ojos oscuros, blusa de tirantes **crema**. Expresión serena, sonrisa suave. |
+| **Fidelidad (anterior)** | **Cabello castaño oscuro larguísimo y lacio con raya al centro**; ojos oscuros; **labios rojos**; sonrisa pícara; uñas rosa chicle; **rosa tatuada** en el pecho y detalles en cuello y brazos; prenda en **rosa palo con cordones**; fondo partido en azul marino y amarillo intenso. |
 | **Rediseño** | Rostro de óvalo alargado, pómulos suaves, ojos almendrados con delineado, nariz mediana propia. El **corsé** pasa a **blusa-corsé con tirantes anchos, cordones y cobertura completa de escote** (sin escote pronunciado). La **rosa tatuada** se dibuja como diseño propio, en el hombro, visible solo con ciertas prendas. Sin marca de agua. |
 | **Rasgos** | Sonrisa de lado, mirada directa, mano jugando con el cabello (pose firma). Porte de cantante: espalda recta, hombros abiertos. |
 | **Paleta** | Rosa palo #E8A6A0 · Rojo #C2272D · Dorado #D9A93B · Azul marino #14224A · Amarillo #F5D000 |
@@ -69,7 +73,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | **Cabello castaño ondulado con luces rubias a la altura del pecho, raya al centro**; ojos claros verde-grisáceos; mirada intensa **por encima del hombro**; piel luminosa; labios nude; **blusa negra de terciopelo con tachuelas brillantes**; fondo coral liso. |
+| **Diseño 2026-12** | (Portada, al centro.) **Cabello lacio azul marino a los hombros**, ojos azules, aretes colgantes pequeños, **saco azul marino entallado sobre blusa blanca**. Sonrisa segura, postura impecable. |
+| **Fidelidad (anterior)** | **Cabello castaño ondulado con luces rubias a la altura del pecho, raya al centro**; ojos claros verde-grisáceos; mirada intensa **por encima del hombro**; piel luminosa; labios nude; **blusa negra de terciopelo con tachuelas brillantes**; fondo coral liso. |
 | **Rediseño** | Rostro en corazón, mentón fino, ojos algo más rasgados, cejas más rectas que la foto, nariz recta propia. Pose de hombro cambiada: mirada de **tres cuartos hacia atrás con la barbilla baja**. |
 | **Rasgos** | Postura impecable, una ceja que se levanta antes de hablar. Joyas finas: aretes de aro, reloj plateado, nunca más de tres piezas. |
 | **Paleta** | Negro terciopelo #1C1A1F · Coral #EE7F78 · Plata #C9CED6 · Nude #D9A98F · Rubio #D8B073 |
@@ -88,7 +93,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | **Pelo oscuro corto recogido** con mechones sueltos y fleco; **lentes de pasta negros cuadrados**; **arete en la nariz**; collar fino con cruz; anillos; **pulsera roja de hilo**; tatuajes pequeños; selfie frente al espejo con el celular; estética casera, sin pose; estampado de cuadros. |
+| **Diseño 2026-12** | (Portada, arriba.) **Cabello negro corto, esponjado y rizado, con fleco**; **lentes redondos de pasta negra gruesa** (antes cuadrados); playera blanca con tirantes de overol de mezclilla. Sonrisa burlona, mano en el pelo. |
+| **Fidelidad (anterior)** | **Pelo oscuro corto recogido** con mechones sueltos y fleco; **lentes de pasta negros cuadrados**; **arete en la nariz**; collar fino con cruz; anillos; **pulsera roja de hilo**; tatuajes pequeños; selfie frente al espejo con el celular; estética casera, sin pose; estampado de cuadros. |
 | **Rediseño** | Rostro redondeado con mejillas llenas, nariz ancha propia, boca pequeña, ojos oscuros. La ropa de playa de la foto **se sustituye por ropa de calle** (camiseta de cuadros, hoodie); el estampado de cuadros se conserva. La calcomanía de marca se reemplaza por **"Panchito"**, un pollito de pixel art (cuenta con los videojuegos). Tatuajes pequeños con **diseños propios** (un control de videojuego, una estrella). |
 | **Rasgos** | Ojeras leves por el turno nocturno, mirada de burla, postura relajada (apoyada en la pared). Siempre con el celular en la mano. |
 | **Paleta** | Negro #232227 · Rojo hilo #D23B3B · Azul cuadro #5A7FC4 · Pared cálida #EDE7DD · Rosa cuadro #E8A8B0 |
@@ -107,7 +113,8 @@ Convención de vestuario: **Base** (diario), **Cita** (según la cita ideal), **
 
 | Campo | Ficha |
 |---|---|
-| **Fidelidad** | Sin imagen de referencia; se parte de la ficha de docs/historia/03. |
+| **Diseño 2026-12** | (Portada, detrás de Valeria.) **Ya tiene referencia:** piel morena, cabello negro a los hombros con fleco, ojos oscuros enormes, **blusa blanca con manchas negras**, pose cómica con **las manos en las mejillas** y boca abierta de emoción. Se conserva la regla: el humor nunca recae en su cuerpo ni en su cara. |
+| **Fidelidad (anterior)** | Sin imagen de referencia; se parte de la ficha de docs/historia/03. |
 | **Diseño** | Presencia grande y expresiva, hombros anchos, **cejas pobladas (una se levanta sola)**, mechón rebelde, **sonrisa enorme con un diente chueco**. Rostro cálido, piel morena clara, ojos oscuros brillantes. Se dibuja con la misma calidad y luz favorecedora que a las demás: es un personaje **digno y querible**. |
 | **Paleta** | Mostaza #D9A02B · Rojo lucha #B5342B · Verde mercado #5E9E4B · Naranja #E58A3C |
 | **Vestuario Base** | **Sudadera de lucha libre desgastada** (diseño ficticio), mochila de mandado, tenis de tianguis, delantal cuando atiende el puesto. |

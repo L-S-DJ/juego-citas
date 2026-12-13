@@ -9,3 +9,6 @@ game/.godot/
 .claude/settings.local.json
 .ccgui/
 *.import.bak
+
+# Salidas temporales de generación de arte (logs de agy, capturas)
+herramientas/arte/salida/

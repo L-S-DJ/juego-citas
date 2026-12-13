@@ -6,16 +6,19 @@
 ## 1. Concepto en una frase
 **"Un cuadro viejo con celular"** (frase de Dalia): elegancia de sastrería sobre una CDMX real, con rostros realistas de ojos expresivos de anime y una luz que pasa de la comedia cálida a la tragedia azul verdosa.
 
-## 2. Estilo: hiperrealista con inspiración anime
+## 2. Estilo: anime semirrealista ilustrado (actualizado 2026-12-13)
+> **Fuente única del estilo:** `imagenes/IMG-inicio.jpeg` (portada del menú, Leonardo, 2026-12-12). Sustituye al estilo "hiperrealista-anime" y al "Ghibli" anteriores. Recortes por personaje en `herramientas/arte/ref_*.png`.
+
 | Elemento | Regla |
 |---|---|
-| Proporciones | Realistas (cabeza 1/7.5). Ojos **+8 % a +12 %** más grandes que lo natural, iris con brillo doble (anime), párpados y pestañas marcadas. Nunca caricatura de ojos gigantes. |
-| Piel | Realista con poros suaves y rubor; sombreado en 2 pasos suaves (base + sombra cálida) para dar "pintura", no plástico. |
-| Cabello | Es la **firma de cada chica**: mechones definidos con brillo anime (banda de luz) y contorno fino 1 a 2 px solo en el pelo y la ropa. |
-| Línea | Contorno oscuro fino y **suelto** (heredado de estilo-ejemplo) en pelo, pliegues y siluetas; ausente en el rostro frontal. |
-| Ropa y objetos | Realistas, con textura legible (terciopelo, lana, mezclilla, vinil). Los objetos de la cultura chilanga se dibujan con cariño y detalle. |
-| Fondos | Pintura realista con **desenfoque de profundidad**; las personas de fondo en siluetas. Nunca fotos directas. |
-| Cámara | Retrato de pecho (diálogo), 3/4 de cuerpo (citas), plano abierto (lugares). Contrapicado leve para dar presencia a la chica. |
+| Proporciones | Realistas (cabeza 1/7). Ojos anime grandes y expresivos, iris con brillo doble; narices y bocas sencillas. Adultos siempre. |
+| Línea | **Contorno negro limpio y marcado** en todo: rostro, pelo, ropa y fondo. Grosor medio y uniforme. |
+| Color y sombra | *Cel-shading* suave: base + una sombra + un brillo. Colores **saturados y cálidos**; rubor rosado en mejillas. |
+| Luz | Día claro, cielo azul con nubes blancas; luz cálida lateral. La tragedia (modo Sombra, §5) cambia la luz, no el trazo. |
+| Cabello | Firma de cada personaje: mechones grandes con banda de brillo y contorno negro. |
+| Fondos | CDMX detallada e ilustrada con el mismo contorno: edificios de cristal, Reforma, el Ángel, árboles. Sin fotos, sin marcas, sin letreros reales. |
+| Cámara | Retrato de cintura arriba en 3/4 (diálogo), plano abierto (lugares). |
+| Generación | Nano Banana (`generate_image` de Antigravity `agy`), siempre con la portada y el recorte del personaje como referencias. Script: `herramientas/arte/lote.sh`. |
 
 ### 2.1 Qué tomamos de estilo-ejemplo.png
 Ilustración de tono melancólico: paleta **verde azulado apagado + ocre crema**, línea suelta, sombras densas y un "monstruo" de pelo oscuro que representa lo que la persona esconde mientras sonríe. Es la referencia del **modo Sombra** (sección 5): se activa en escenas de tragedia (ataque de pánico de Lila en Xochimilco, la sastrería, rupturas). Comedia y tragedia en la misma imagen: la chica sonríe, el fondo no.
